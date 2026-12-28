@@ -1,0 +1,210 @@
+genus,family,region,continent,fossil_collections,youngest_fossil_My,nearest_living_range_km,species_that_would_find_climate,regions_native_today
+Acalypha,Euphorbiaceae,Germany,EUROPE,1,11.63,2650,4,211
+Acer,Sapindaceae,West Siberia,ASIA-TEMPERATE,2,5.333,9,9,162
+Aesculus,Sapindaceae,France,EUROPE,2,0.774,479,5,54
+Aesculus,Sapindaceae,Germany,EUROPE,7,2.58,139,3,54
+Aesculus,Sapindaceae,Nevada,NORTHERN AMERICA,4,9.4,14,1,54
+Aesculus,Sapindaceae,Poland,EUROPE,1,11.63,352,2,54
+Agathis,Araucariaceae,New South Wales,AUSTRALASIA,1,11.63,16,1,14
+Aglaia,Meliaceae,West Himalaya,ASIA-TROPICAL,1,11.63,15,2,40
+Alangium,Cornaceae,France,EUROPE,1,3.6,2903,2,59
+Alangium,Cornaceae,Germany,EUROPE,2,7.246,3041,2,59
+Alphitonia,Rhamnaceae,China South-Central,ASIA-TEMPERATE,1,5.333,17,3,26
+Amorpha,Fabaceae,Nevada,NORTHERN AMERICA,2,9.4,14,1,38
+Ampelopsis,Vitaceae,France,EUROPE,1,3.6,1586,6,64
+Ampelopsis,Vitaceae,Germany,EUROPE,26,2.58,1350,4,64
+Ampelopsis,Vitaceae,Poland,EUROPE,1,13.82,1007,3,64
+Annona,Annonaceae,Assam,ASIA-TROPICAL,1,0.0117,17,30,88
+Annona,Annonaceae,China Southeast,ASIA-TEMPERATE,1,0.774,16,44,88
+Annona,Annonaceae,Chile Central,SOUTHERN AMERICA,2,5.333,15,1,88
+Annona,Annonaceae,West Himalaya,ASIA-TROPICAL,1,11.63,16,1,88
+Aralia,Araliaceae,France,EUROPE,1,3.6,2020,17,122
+Aralia,Araliaceae,Germany,EUROPE,8,2.58,2729,10,122
+Aralia,Araliaceae,Poland,EUROPE,3,11.63,3004,9,122
+Aralia,Araliaceae,West Siberia,ASIA-TEMPERATE,13,5.333,1248,2,122
+Araucaria,Araucariaceae,Tasmania,AUSTRALASIA,1,15.98,289,1,12
+Araucaria,Araucariaceae,Victoria,AUSTRALASIA,22,0.774,15,1,12
+Berchemia,Rhamnaceae,Germany,EUROPE,1,15.98,2702,5,43
+Berchemia,Rhamnaceae,Switzerland,EUROPE,2,5.333,2819,1,43
+Betula,Betulaceae,India,ASIA-TROPICAL,2,0.0,16,1,150
+Botrychium,Ophioglossaceae,Portugal,EUROPE,1,0.0117,14,5,213
+Buxus,Buxaceae,Inner Mongolia,ASIA-TEMPERATE,1,5.333,14,1,85
+Buxus,Buxaceae,Czechia-Slovakia,EUROPE,1,1.8,12,5,85
+Buxus,Buxaceae,Poland,EUROPE,2,11.63,11,5,85
+Calocedrus,Cupressaceae,Nevada,NORTHERN AMERICA,1,11.63,14,1,11
+Calophyllum,Calophyllaceae,Nepal,ASIA-TROPICAL,1,2.58,16,2,103
+Calophyllum,Calophyllaceae,West Himalaya,ASIA-TROPICAL,2,11.63,16,1,103
+Carpinus,Betulaceae,Portugal,EUROPE,3,2.58,14,15,96
+Carpinus,Betulaceae,Washington,NORTHERN AMERICA,1,5.333,485,16,96
+Carya,Juglandaceae,California,NORTHERN AMERICA,1,11.63,589,1,48
+Carya,Juglandaceae,China North-Central,ASIA-TEMPERATE,1,15.98,15,1,48
+Carya,Juglandaceae,France,EUROPE,2,0.129,3584,3,48
+Carya,Juglandaceae,Italy,EUROPE,1,0.129,4479,8,48
+Carya,Juglandaceae,Japan,ASIA-TEMPERATE,5,3.6,618,7,48
+Carya,Juglandaceae,Portugal,EUROPE,8,2.58,3701,2,48
+Carya,Juglandaceae,Transcaucasus,ASIA-TEMPERATE,5,15.98,3852,1,48
+Carya,Juglandaceae,West Himalaya,ASIA-TROPICAL,4,0.0,961,6,48
+Castanea,Fagaceae,Manchuria,ASIA-TEMPERATE,2,2.58,14,1,48
+Castanea,Fagaceae,Portugal,EUROPE,8,2.58,14,4,48
+Cedrela,Meliaceae,California,NORTHERN AMERICA,2,11.63,16,2,40
+Cedrus,Pinaceae,China South-Central,ASIA-TEMPERATE,2,2.58,16,3,11
+Cedrus,Pinaceae,Italy,EUROPE,2,0.129,597,3,11
+Cedrus,Pinaceae,Portugal,EUROPE,6,0.0,187,3,11
+Cedrus,Pinaceae,Transcaucasus,ASIA-TEMPERATE,3,15.98,14,3,11
+Celastrus,Celastraceae,Washington,NORTHERN AMERICA,2,5.333,85,13,112
+Celtis,Cannabaceae,Argentina South,SOUTHERN AMERICA,1,5.333,14,9,239
+Celtis,Cannabaceae,Germany,EUROPE,2,2.58,12,7,239
+Celtis,Cannabaceae,Hungary,EUROPE,11,0.0117,12,8,239
+Celtis,Cannabaceae,Poland,EUROPE,1,11.63,130,5,239
+Cercidiphyllum,Cercidiphyllaceae,Germany,EUROPE,5,2.58,5623,1,4
+Cercidiphyllum,Cercidiphyllaceae,Switzerland,EUROPE,1,13.82,6128,1,4
+Cercis,Fabaceae,Japan,ASIA-TEMPERATE,2,0.774,541,5,65
+Cercis,Fabaceae,Washington,NORTHERN AMERICA,1,5.333,13,6,65
+Chamaecyparis,Cupressaceae,Germany,EUROPE,9,2.58,1350,2,20
+Chamaecyparis,Cupressaceae,Poland,EUROPE,1,11.63,1007,1,20
+Cleome,Cleomaceae,Germany,EUROPE,8,11.63,139,5,217
+Clethra,Clethraceae,Germany,EUROPE,2,11.63,2546,6,72
+Colubrina,Rhamnaceae,Trinidad-Tobago,SOUTHERN AMERICA,1,2.58,18,4,101
+Corylopsis,Hamamelidaceae,France,EUROPE,1,3.6,5687,3,10
+Corylopsis,Hamamelidaceae,Transcaucasus,ASIA-TEMPERATE,1,20.45,2578,1,10
+Corylus,Betulaceae,West Siberia,ASIA-TEMPERATE,1,15.98,8,3,113
+Coussapoa,Urticaceae,Trinidad-Tobago,SOUTHERN AMERICA,1,2.58,18,7,24
+Cupressus,Cupressaceae,Manchuria,ASIA-TEMPERATE,1,11.63,11,3,19
+Cupressus,Cupressaceae,Germany,EUROPE,1,2.58,12,2,19
+Dacrycarpus,Podocarpaceae,Tasmania,AUSTRALASIA,3,0.129,1473,2,23
+Dacrycarpus,Podocarpaceae,Victoria,AUSTRALASIA,23,0.774,1622,1,23
+Dacrydium,Podocarpaceae,Queensland,AUSTRALASIA,18,0.0,16,2,21
+Dacrydium,Podocarpaceae,Victoria,AUSTRALASIA,22,0.774,15,1,21
+Diospyros,Ebenaceae,California,NORTHERN AMERICA,1,11.63,16,7,177
+Diospyros,Ebenaceae,Germany,EUROPE,1,13.82,1350,1,177
+Diospyros,Ebenaceae,Switzerland,EUROPE,1,13.82,1472,1,177
+Diospyros,Ebenaceae,Washington,NORTHERN AMERICA,1,5.333,1393,3,177
+Dipterocarpus,Dipterocarpaceae,China Southeast,ASIA-TEMPERATE,1,13.82,16,5,19
+Dipterocarpus,Dipterocarpaceae,Nepal,ASIA-TROPICAL,1,2.58,16,2,19
+Dodonaea,Sapindaceae,California,NORTHERN AMERICA,1,12.5,15,1,164
+Eucalyptus,Myrtaceae,India,ASIA-TROPICAL,1,0.0,3244,45,13
+Eurya,Pentaphylacaceae,Denmark,EUROPE,2,11.63,4649,1,41
+Eurya,Pentaphylacaceae,Germany,EUROPE,54,2.58,4678,3,41
+Eurya,Pentaphylacaceae,Poland,EUROPE,1,13.82,4077,2,41
+Fagus,Fagaceae,Portugal,EUROPE,2,2.58,14,4,78
+Ficus,Moraceae,California,NORTHERN AMERICA,1,12.5,16,25,196
+Ficus,Moraceae,Germany,EUROPE,8,11.63,990,4,196
+Ficus,Moraceae,Italy,EUROPE,1,0.0117,60,50,196
+Ficus,Moraceae,Washington,NORTHERN AMERICA,2,5.333,1499,10,196
+Fissistigma,Annonaceae,West Himalaya,ASIA-TROPICAL,1,2.58,15,7,20
+Garcinia,Clusiaceae,West Himalaya,ASIA-TROPICAL,1,11.63,15,4,117
+Gaylussacia,Ericaceae,Germany,EUROPE,4,3.6,3952,2,51
+Gleditsia,Fabaceae,Germany,EUROPE,1,15.98,2068,2,69
+Gluta,Anacardiaceae,Nepal,ASIA-TROPICAL,1,2.58,16,1,18
+Hoffmannia,Rubiaceae,Chile Central,SOUTHERN AMERICA,1,5.333,15,8,27
+Hydnocarpus,Achariaceae,West Himalaya,ASIA-TROPICAL,1,11.63,15,1,18
+Hydrangea,Hydrangeaceae,Nevada,NORTHERN AMERICA,2,15.98,278,1,76
+Hydrangea,Hydrangeaceae,Washington,NORTHERN AMERICA,1,5.333,1393,23,76
+Ilex,Aquifoliaceae,Poland,EUROPE,2,11.63,11,9,190
+Ilex,Aquifoliaceae,Victoria,AUSTRALASIA,14,0.774,576,49,190
+Jasminum,Oleaceae,Poland,EUROPE,1,11.63,130,2,106
+Kayea,Calophyllaceae,India,ASIA-TROPICAL,1,5.333,17,1,16
+Koelreuteria,Sapindaceae,Japan,ASIA-TEMPERATE,1,5.333,36,3,9
+Lannea,Anacardiaceae,West Himalaya,ASIA-TROPICAL,1,0.0117,15,1,64
+Larix,Pinaceae,Nevada,NORTHERN AMERICA,6,11.63,19,3,76
+Laurus,Lauraceae,Washington,NORTHERN AMERICA,6,5.333,1393,1,22
+Liquidambar,Altingiaceae,France,EUROPE,1,3.6,1581,3,50
+Liquidambar,Altingiaceae,Italy,EUROPE,2,0.0117,596,4,50
+Liquidambar,Altingiaceae,Japan,ASIA-TEMPERATE,15,0.774,36,7,50
+Liquidambar,Altingiaceae,Portugal,EUROPE,5,2.58,2691,3,50
+Liquidambar,Altingiaceae,Transcaucasus,ASIA-TEMPERATE,3,15.98,14,1,50
+Macaranga,Euphorbiaceae,Victoria,AUSTRALASIA,12,0.774,15,1,90
+Magnolia,Magnoliaceae,California,NORTHERN AMERICA,2,2.58,16,18,89
+Magnolia,Magnoliaceae,France,EUROPE,1,3.6,4842,13,89
+Magnolia,Magnoliaceae,Germany,EUROPE,64,2.58,4678,4,89
+Magnolia,Magnoliaceae,Italy,EUROPE,1,0.0117,4555,25,89
+Magnolia,Magnoliaceae,Poland,EUROPE,2,11.63,4077,3,89
+Magnolia,Magnoliaceae,Switzerland,EUROPE,4,5.333,5030,2,89
+Magnolia,Magnoliaceae,Transcaucasus,ASIA-TEMPERATE,2,15.98,1964,9,89
+Magnolia,Magnoliaceae,Washington,NORTHERN AMERICA,3,5.333,1499,10,89
+Meliosma,Sabiaceae,France,EUROPE,1,3.6,4821,19,62
+Meliosma,Sabiaceae,Germany,EUROPE,9,2.58,4410,8,62
+Meliosma,Sabiaceae,Poland,EUROPE,2,11.63,3816,3,62
+Microcachrys,Podocarpaceae,New Zealand South,AUSTRALASIA,3,15.98,1473,1,1
+Mitrephora,Annonaceae,Nepal,ASIA-TROPICAL,1,2.58,16,1,24
+Myrica,Myricaceae,Argentina South,SOUTHERN AMERICA,2,5.333,15,2,152
+Myrica,Myricaceae,Switzerland,EUROPE,3,5.333,12,2,152
+Myrica,Myricaceae,Transcaucasus,ASIA-TEMPERATE,1,20.45,926,7,152
+Nectandra,Lauraceae,China South-Central,ASIA-TEMPERATE,1,11.63,16,22,38
+Nectandra,Lauraceae,Chile Central,SOUTHERN AMERICA,1,5.333,15,7,38
+Nyssa,Nyssaceae,California,NORTHERN AMERICA,1,11.63,589,1,53
+Nyssa,Nyssaceae,France,EUROPE,1,3.6,4457,2,53
+Nyssa,Nyssaceae,Japan,ASIA-TEMPERATE,4,2.58,618,3,53
+Nyssa,Nyssaceae,Portugal,EUROPE,9,2.58,4501,1,53
+Nyssa,Nyssaceae,Transcaucasus,ASIA-TEMPERATE,2,15.98,3643,1,53
+Oenanthe,Apiaceae,Queensland,AUSTRALASIA,11,0.0,56,5,103
+Ormosia,Fabaceae,West Himalaya,ASIA-TROPICAL,1,11.63,15,6,56
+Parrotia,Hamamelidaceae,France,EUROPE,1,0.129,2508,1,3
+Passiflora,Passifloraceae,Germany,EUROPE,1,15.98,2729,16,110
+Persea,Lauraceae,Germany,EUROPE,5,2.58,2546,3,50
+Phoebe,Lauraceae,Chile Central,SOUTHERN AMERICA,1,5.333,15,8,28
+Physalis,Solanaceae,France,EUROPE,1,3.6,13,22,112
+Physalis,Solanaceae,Germany,EUROPE,5,2.58,139,1,112
+Physalis,Solanaceae,Italy,EUROPE,2,0.0117,13,32,112
+Physalis,Solanaceae,Poland,EUROPE,1,11.63,130,2,112
+Physocarpus,Rosaceae,Germany,EUROPE,2,2.58,4053,3,60
+Picea,Pinaceae,Great Britain,EUROPE,1,1.8,12,4,108
+Picea,Pinaceae,Portugal,EUROPE,10,0.0117,14,2,108
+Pinus,Pinaceae,DR Congo,AFRICA,1,0.0,1598,27,177
+Platanus,Platanaceae,Washington,NORTHERN AMERICA,2,5.333,408,1,63
+Podocarpus,Podocarpaceae,Poland,EUROPE,2,11.63,3004,1,96
+Pseudotsuga,Pinaceae,Germany,EUROPE,1,11.63,4365,2,24
+Pseudotsuga,Pinaceae,Poland,EUROPE,2,11.63,4165,2,24
+Psidium,Myrtaceae,India,ASIA-TROPICAL,1,2.58,4526,21,42
+Quercus,Fagaceae,West Siberia,ASIA-TEMPERATE,2,11.63,8,2,163
+Quintinia,Paracryphiaceae,Tasmania,AUSTRALASIA,1,0.129,289,1,8
+Quintinia,Paracryphiaceae,Victoria,AUSTRALASIA,15,0.774,15,1,8
+Rhus,Anacardiaceae,Denmark,EUROPE,1,11.63,420,2,145
+Rhus,Anacardiaceae,Germany,EUROPE,1,11.63,12,4,145
+Rhus,Anacardiaceae,Poland,EUROPE,1,11.63,12,3,145
+Sapindus,Sapindaceae,Argentina South,SOUTHERN AMERICA,2,5.333,14,1,88
+Sapindus,Sapindaceae,California,NORTHERN AMERICA,1,2.58,15,2,88
+Sapindus,Sapindaceae,Chile Central,SOUTHERN AMERICA,1,5.333,15,2,88
+Sapindus,Sapindaceae,West Himalaya,ASIA-TROPICAL,1,11.63,15,2,88
+Sapium,Euphorbiaceae,France,EUROPE,1,3.6,2020,1,39
+Sassafras,Lauraceae,Japan,ASIA-TEMPERATE,2,2.58,50,3,39
+Schinopsis,Anacardiaceae,Argentina South,SOUTHERN AMERICA,1,5.333,14,1,8
+Schinus,Anacardiaceae,Virginia,NORTHERN AMERICA,1,0.774,648,1,14
+Schisandra,Schisandraceae,France,EUROPE,1,3.6,5152,4,36
+Securidaca,Polygalaceae,West Himalaya,ASIA-TROPICAL,1,11.63,16,2,91
+Sideroxylon,Sapotaceae,Portugal,EUROPE,1,2.58,187,4,102
+Sophora,Fabaceae,Nevada,NORTHERN AMERICA,3,9.4,14,6,154
+Sophora,Fabaceae,Washington,NORTHERN AMERICA,1,5.333,13,13,154
+Stachyurus,Stachyuraceae,Germany,EUROPE,3,2.58,5215,1,13
+Styrax,Styracaceae,Argentina South,SOUTHERN AMERICA,1,5.333,14,2,99
+Styrax,Styracaceae,France,EUROPE,1,3.6,13,12,99
+Styrax,Styracaceae,Germany,EUROPE,23,2.58,56,2,99
+Styrax,Styracaceae,Poland,EUROPE,1,11.63,352,1,99
+Symplocos,Symplocaceae,France,EUROPE,1,3.6,5152,31,96
+Symplocos,Symplocaceae,Germany,EUROPE,74,2.58,4678,9,96
+Symplocos,Symplocaceae,Massachusetts,NORTHERN AMERICA,1,5.333,317,2,96
+Symplocos,Symplocaceae,Poland,EUROPE,2,11.63,4077,3,96
+Symplocos,Symplocaceae,Tasmania,AUSTRALASIA,1,0.129,289,29,96
+Symplocos,Symplocaceae,Victoria,AUSTRALASIA,21,0.774,15,29,96
+Ternstroemia,Pentaphylacaceae,France,EUROPE,1,3.6,3159,5,72
+Tetrastigma,Vitaceae,Germany,EUROPE,25,5.333,3712,1,36
+Thuja,Cupressaceae,Germany,EUROPE,3,11.63,683,1,39
+Trichilia,Meliaceae,West Himalaya,ASIA-TROPICAL,1,2.58,15,1,88
+Tsuga,Pinaceae,France,EUROPE,2,0.129,3584,6,48
+Tsuga,Pinaceae,Germany,EUROPE,11,2.58,4053,5,48
+Tsuga,Pinaceae,Italy,EUROPE,2,0.129,4479,6,48
+Tsuga,Pinaceae,Kamchatka,ASIA-TEMPERATE,3,11.63,684,1,48
+Tsuga,Pinaceae,Poland,EUROPE,2,11.63,4077,4,48
+Tsuga,Pinaceae,Portugal,EUROPE,4,2.58,3701,2,48
+Tsuga,Pinaceae,Transcaucasus,ASIA-TEMPERATE,1,20.45,1964,4,48
+Ulmus,Ulmaceae,California,NORTHERN AMERICA,2,2.58,16,9,150
+Ulmus,Ulmaceae,Nevada,NORTHERN AMERICA,3,9.4,262,3,150
+Ulmus,Ulmaceae,Washington,NORTHERN AMERICA,2,5.333,85,11,150
+Vitis,Vitaceae,Denmark,EUROPE,2,11.63,11,2,140
+Vitis,Vitaceae,Poland,EUROPE,4,11.63,11,5,140
+Vitis,Vitaceae,Portugal,EUROPE,1,12.75,187,17,140
+Vitis,Vitaceae,West Siberia,ASIA-TEMPERATE,5,11.63,751,1,140
+Weigela,Caprifoliaceae,Germany,EUROPE,3,2.58,5623,1,11
+Weigela,Caprifoliaceae,West Siberia,ASIA-TEMPERATE,2,5.333,1248,1,11
+Xanthophyllum,Polygalaceae,West Himalaya,ASIA-TROPICAL,1,11.63,16,1,25
+Zanthoxylum,Rutaceae,Germany,EUROPE,5,5.333,2694,5,185

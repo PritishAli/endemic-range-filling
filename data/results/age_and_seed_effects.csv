@@ -1,0 +1,7 @@
+effect,species,events,odds_ratio_per_SD,lo,hi
+"Shorter distance, worldwide",26069,50673,5.0688,4.6789,5.4911
+"Older species, worldwide",26069,50673,1.0866,1.0561,1.1181
+"Lighter seeds, Australia",6979,8390,1.0832,1.0194,1.1511
+"Fleshy fruit, Australia",10908,10267,0.9585,0.8538,1.076
+"Long-distance dispersal, Australia",5545,9001,1.0212,0.8629,1.2086
+"Long-distance dispersal, Europe",3412,8444,1.0592,0.9957,1.1267

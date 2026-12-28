@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite this repository and the paper."
+type: dataset
+title: "Climate, distance and lost ranges in endemic plants: code and data"
+version: 1.0.0
+authors:
+  - family-names: "Ali"
+    given-names: "Pritish"
+    affiliation: "National Institute of Technical Teachers’ Training and Research, Kolkata 700106, India"
+    orcid: "https://orcid.org/0009-0006-6147-1203"
+  - family-names: "Ali"
+    given-names: "Ashif"
+    affiliation: "Palaeobotany, Palynology and Plant Evolution Laboratory, Department of Botany, Sidho-Kanho-Birsha University, Ranchi Road, Purulia 723104, India"
+    orcid: "https://orcid.org/0000-0003-0236-7060"
+  - family-names: "Khan"
+    given-names: "Mahasin Ali"
+    affiliation: "Palaeobotany, Palynology and Plant Evolution Laboratory, Department of Botany, Sidho-Kanho-Birsha University, Ranchi Road, Purulia 723104, India"
+    orcid: "https://orcid.org/0000-0003-4060-5584"
+repository-code: "https://github.com/PritishAli/endemic-range-filling"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - biogeography
+  - climatic niche
+  - dispersal limitation
+  - endemism
+  - fossil plants
+  - naturalization
+  - range filling

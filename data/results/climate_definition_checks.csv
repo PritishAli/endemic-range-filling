@@ -1,0 +1,6 @@
+definition,bound,sea,far,near
+main,0.095,0.258,0.016,0.631
+middle 90%,0.143,0.304,0.025,0.529
+full range,0.066,0.188,0.007,0.74
+box + ellipsoid,0.356,0.292,0.037,0.314
+surveyed land only,0.111,0.258,0.017,0.614

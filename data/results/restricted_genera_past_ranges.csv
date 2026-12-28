@@ -1,0 +1,127 @@
+genus,family,living_species,living_regions,fossil_collections,beyond_500km,another_continent,farthest_km,fossil_continents,youngest_beyond_My,living_home,lost_sites_suitable_now
+Glyptostrobus,Cupressaceae,1,5,272,True,True,10036.68,"Asia, EUROPE, NORTHERN AMERICA",2.58,Asia,0.0
+Cercidiphyllum,Cercidiphyllaceae,2,4,193,True,True,7934.54,"Asia, EUROPE, NORTHERN AMERICA",2.58,Asia,0.02
+Sequoia,Cupressaceae,1,7,179,True,True,8186.44,"Asia, EUROPE, NORTHERN AMERICA, SOUTHERN AMERICA",2.58,NORTHERN AMERICA,0.01
+Metasequoia,Cupressaceae,1,2,165,True,True,9277.22,"Asia, EUROPE, NORTHERN AMERICA",2.58,Asia,0.01
+Platycarya,Juglandaceae,2,6,95,True,True,9177.3,"Asia, EUROPE, NORTHERN AMERICA",2.58,Asia,0.05
+Eucommia,Eucommiaceae,1,3,80,True,True,9687.6,"Asia, EUROPE, NORTHERN AMERICA",3.6,Asia,0.02
+Cyclocarya,Juglandaceae,2,4,39,True,True,9040.36,"Asia, EUROPE, NORTHERN AMERICA",2.58,Asia,0.0
+Phyllocladus,Podocarpaceae,4,8,29,True,False,823.62,AUSTRALASIA,0.01,Asia,0.0
+Sciadopitys,Sciadopityaceae,1,1,27,True,True,9458.59,"Asia, EUROPE, NORTHERN AMERICA",2.58,Asia,0.0
+Pseudolarix,Pinaceae,1,2,25,True,True,7292.37,"Asia, EUROPE, NORTHERN AMERICA",2.58,Asia,0.0
+Monotoca,Ericaceae,11,7,23,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Quintinia,Escalloniaceae,26,8,23,True,False,644.66,AUSTRALASIA,0.13,AUSTRALASIA,1.0
+Athrotaxis,Cupressaceae,2,6,23,True,True,4552.9,"AUSTRALASIA, EUROPE",23.04,AUSTRALASIA,0.0
+Corymbia,Myrtaceae,96,7,21,False,False,7.35,AUSTRALASIA,,AUSTRALASIA,
+Microcachrys,Podocarpaceae,1,1,20,True,False,1762.82,AUSTRALASIA,15.98,AUSTRALASIA,0.5
+Acmopyle,Podocarpaceae,2,2,19,True,True,8921.05,"AUSTRALASIA, SOUTHERN AMERICA",27.3,PACIFIC,0.0
+Sequoiadendron,Cupressaceae,1,1,19,True,True,7574.03,"EUROPE, NORTHERN AMERICA",5.33,NORTHERN AMERICA,0.0
+Keteleeria,Pinaceae,4,7,18,True,True,8629.23,"Asia, EUROPE, NORTHERN AMERICA",0.01,Asia,0.15
+Stirlingia,Proteaceae,7,1,17,True,False,1566.02,AUSTRALASIA,0.77,AUSTRALASIA,0.0
+Gymnostoma,Casuarinaceae,14,7,17,True,True,8921.05,"AUSTRALASIA, SOUTHERN AMERICA",15.98,Asia,0.0
+Corylopsis,Hamamelidaceae,25,10,17,True,True,6180.26,"Asia, EUROPE",2.58,Asia,0.07
+Lomatia,Proteaceae,12,10,17,True,True,4812.64,"AUSTRALASIA, NORTHERN AMERICA, SOUTHERN AMERICA",27.3,SOUTHERN AMERICA,0.5
+Parrotia,Hamamelidaceae,2,6,16,True,True,8485.21,"Asia, EUROPE, NORTHERN AMERICA",0.13,Asia,0.31
+Cathaya,Pinaceae,1,2,16,True,True,8318.99,"EUROPE, NORTHERN AMERICA",0.13,Asia,0.11
+Petalostigma,NO_FAMILY_SPECIFIED,5,5,15,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Longetia,NO_FAMILY_SPECIFIED,1,6,13,True,False,1295.48,AUSTRALASIA,0.0,PACIFIC,0.0
+Eremophila,Scrophulariaceae,254,7,13,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Amperea,Euphorbiaceae,8,7,13,False,False,7.35,AUSTRALASIA,,AUSTRALASIA,
+Pelliciera,Tetrameristaceae,2,6,12,True,False,851.36,SOUTHERN AMERICA,23.04,SOUTHERN AMERICA,0.0
+Sphenostemon,Paracryphiaceae,9,6,12,True,False,1060.59,AUSTRALASIA,33.9,Asia,0.0
+Balanops,NO_FAMILY_SPECIFIED,9,4,11,False,False,29.17,AUSTRALASIA,,PACIFIC,
+Eucryphia,Cunoniaceae,7,7,11,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Flindersia,Rutaceae,17,6,10,False,False,29.17,AUSTRALASIA,,Asia,
+Archontophoenix,Arecaceae,6,2,10,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Lagarostrobos,Podocarpaceae,1,3,10,False,False,213.61,AUSTRALASIA,,AUSTRALASIA,
+Lyonothamnus,Rosaceae,1,1,9,False,False,152.76,NORTHERN AMERICA,,NORTHERN AMERICA,
+Bursaria,Pittosporaceae,8,7,9,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Akania,Akaniaceae,1,2,8,True,True,9174.32,SOUTHERN AMERICA,48.07,AUSTRALASIA,0.0
+Choriceras,Picrodendraceae,2,3,8,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Dipteronia,Sapindaceae,2,3,8,True,True,8996.92,NORTHERN AMERICA,15.98,Asia,0.0
+Stenocarpus,NO_FAMILY_SPECIFIED,23,6,8,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Musgravea,Proteaceae,2,1,7,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Vauquelinia,Rosaceae,4,8,7,True,False,916.59,NORTHERN AMERICA,5.33,NORTHERN AMERICA,0.0
+Ripogonum,Ripogonaceae,6,8,7,True,True,7389.78,"AUSTRALASIA, SOUTHERN AMERICA",48.07,AUSTRALASIA,0.0
+Geissois,Escalloniaceae,19,6,7,True,False,551.93,AUSTRALASIA,27.3,PACIFIC,0.0
+Papuacedrus,Cupressaceae,1,2,7,True,True,10592.56,"AUSTRALASIA, SOUTHERN AMERICA",23.04,Asia,0.0
+Athyana,Sapindaceae,1,4,6,True,True,5346.76,NORTHERN AMERICA,27.3,SOUTHERN AMERICA,0.0
+Cardwellia,Proteaceae,1,1,6,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Orites,Proteaceae,8,8,6,False,False,22.47,"AUSTRALASIA, SOUTHERN AMERICA",,AUSTRALASIA,
+Cenarrhenes,Proteaceae,1,2,5,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Schinopsis,Anacardiaceae,7,8,5,True,False,507.61,SOUTHERN AMERICA,5.33,SOUTHERN AMERICA,0.0
+Hodgkinsonia,Rubiaceae,1,2,5,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Emmenosperma,Rhamnaceae,5,8,5,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Oraniopsis,Arecaceae,1,1,5,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Brachychiton,Sterculiaceae,33,7,5,False,False,18.53,AUSTRALASIA,,AUSTRALASIA,
+Gynocardia,Flacourtiaceae,1,8,4,False,False,67.71,Asia,,Asia,
+Thujopsis,Cupressaceae,1,6,4,False,False,11.9,Asia,,Asia,
+Fokienia,Cupressaceae,1,4,4,True,True,8916.71,"Asia, NORTHERN AMERICA",56.0,Asia,0.0
+Beauprea,NO_FAMILY_SPECIFIED,13,1,4,True,True,2651.86,AUSTRALASIA,0.77,PACIFIC,0.0
+Cryptomeria,Cupressaceae,1,3,4,True,True,6636.83,"Asia, EUROPE",2.58,Asia,0.0
+Agastachys,Proteaceae,1,1,4,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Callicoma,Cunoniaceae,1,3,4,True,False,559.62,AUSTRALASIA,27.3,AUSTRALASIA,0.0
+Tapiscia,Tapisciaceae,2,4,4,True,True,8479.35,"Asia, EUROPE, NORTHERN AMERICA",37.71,Asia,0.0
+Taiwania,Cupressaceae,1,5,3,True,True,5285.57,"Asia, EUROPE",5.33,Asia,0.33
+Paulownia,Scrophulariaceae,7,9,3,True,True,7258.28,"Asia, EUROPE, NORTHERN AMERICA",11.63,Asia,0.0
+Synoum,Meliaceae,1,2,3,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Umbellularia,Lauraceae,1,4,3,False,False,11.91,NORTHERN AMERICA,,NORTHERN AMERICA,
+Fitzroya,Cupressaceae,1,3,3,False,False,0.0,AUSTRALASIA,,SOUTHERN AMERICA,
+Trochodendron,Trochodendraceae,1,3,3,True,True,6512.0,"Asia, NORTHERN AMERICA",20.45,Asia,0.0
+Argophyllum,NO_FAMILY_SPECIFIED,18,3,3,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Darlingia,NO_FAMILY_SPECIFIED,2,1,3,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Carronia,Menispermaceae,4,3,3,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Amentotaxus,Taxaceae,7,10,3,True,True,8616.97,NORTHERN AMERICA,48.07,Asia,0.0
+Cannabis,Cannabaceae,1,8,3,False,False,166.75,Asia,,Asia,
+Daphnandra,Atherospermataceae,7,3,3,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Mortoniodendron,Malvaceae,16,10,3,True,True,6442.77,"EUROPE, SOUTHERN AMERICA",2.58,SOUTHERN AMERICA,0.0
+Tetracentron,Trochodendraceae,1,8,2,True,False,1424.48,Asia,5.33,Asia,0.0
+Halfordia,Rutaceae,1,2,2,True,True,1871.21,AUSTRALASIA,0.01,PACIFIC,0.0
+Nothopegia,Anacardiaceae,10,4,2,False,False,45.28,Asia,,Asia,
+Parrotiopsis,Hamamelidaceae,1,3,2,False,False,0.0,Asia,,Asia,
+Ceratopetalum,Cunoniaceae,9,4,2,True,True,9174.32,SOUTHERN AMERICA,48.07,AUSTRALASIA,0.0
+Doryphora,Atherospermataceae,2,3,2,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Bauera,Cunoniaceae,4,5,2,False,False,7.35,AUSTRALASIA,,AUSTRALASIA,
+Allocasuarina,Casuarinaceae,61,7,2,False,False,7.35,AUSTRALASIA,,AUSTRALASIA,
+Burretiodendron,Malvaceae,6,7,2,False,False,12.58,Asia,,Asia,
+Laurelia,Atherospermataceae,2,5,2,False,False,9.27,"AUSTRALASIA, SOUTHERN AMERICA",,AUSTRALASIA,
+Isopogon,Proteaceae,41,6,2,False,False,7.35,AUSTRALASIA,,AUSTRALASIA,
+Atherosperma,Atherospermataceae,1,8,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Austrocedrus,Cupressaceae,1,3,1,True,True,7985.87,AUSTRALASIA,15.98,SOUTHERN AMERICA,1.0
+Anodopetalum,Cunoniaceae,1,1,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Boronia,Rutaceae,135,8,1,False,False,7.35,AUSTRALASIA,,AUSTRALASIA,
+Beyeria,Euphorbiaceae,25,7,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Camptotheca,Nyssaceae,2,3,1,True,False,830.08,Asia,27.3,Asia,0.0
+Carrierea,Flacourtiaceae,4,3,1,False,False,168.3,Asia,,Asia,
+Geijera,Rutaceae,8,7,1,True,False,6032.49,Asia,11.63,AUSTRALASIA,0.0
+Earina,Orchidaceae,7,7,1,False,False,9.27,AUSTRALASIA,,PACIFIC,
+Eugeissona,Arecaceae,6,3,1,True,False,2538.8,Asia,5.33,Asia,0.0
+Falcatifolium,Podocarpaceae,6,8,1,True,True,2711.87,AUSTRALASIA,33.9,Asia,0.0
+Epacris,Ericaceae,56,9,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Chamaebatiaria,Rosaceae,1,6,1,False,False,7.56,NORTHERN AMERICA,,NORTHERN AMERICA,
+Dendrokingstonia,Annonaceae,3,3,1,True,False,2074.05,Asia,11.63,Asia,0.0
+Diselma,Cupressaceae,1,1,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Chloroxylon,Meliaceae,1,4,1,False,False,40.54,Asia,,Asia,
+Cephalomappa,Euphorbiaceae,6,6,1,False,False,374.28,Asia,,Asia,
+Anopterus,Escalloniaceae,2,3,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Hemiptelea,Ulmaceae,1,6,1,False,False,24.5,Asia,,Asia,
+Irvingbaileya,NO_FAMILY_SPECIFIED,1,1,1,False,False,29.17,AUSTRALASIA,,AUSTRALASIA,
+Humboldtia,Fabaceae,8,7,1,False,False,74.13,Asia,,Asia,
+Humbertochloa,Poaceae,2,2,1,False,False,282.86,AFRICA,,AFRICA,
+Liparophyllum,Menyanthaceae,8,7,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Oxylobium,Fabaceae,8,5,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Mussaendopsis,Rubiaceae,2,5,1,True,False,2666.71,Asia,5.33,Asia,0.0
+Loropetalum,Hamamelidaceae,5,7,1,False,False,0.0,Asia,,Asia,
+Milligania,Asteliaceae,5,1,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Halocarpus,Podocarpaceae,3,2,1,False,False,0.0,AUSTRALASIA,,AUSTRALASIA,
+Haplorhus,Anacardiaceae,1,2,1,True,True,3089.19,NORTHERN AMERICA,23.04,SOUTHERN AMERICA,0.0
+Koompassia,Fabaceae,3,6,1,True,False,1785.28,Asia,2.58,Asia,0.0
+Phormium,Asphodelaceae,2,6,1,False,False,0.0,AUSTRALASIA,,AUSTRALASIA,
+Schizomeria,Cunoniaceae,9,6,1,True,False,551.93,AUSTRALASIA,27.3,Asia,0.0
+Sarcochlamys,Urticaceae,1,7,1,False,False,147.33,Asia,,Asia,
+Rhodoleia,Hamamelidaceae,6,9,1,False,False,16.84,Asia,,Asia,
+Richea,Ericaceae,11,4,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Regnellidium,Marsileaceae,1,3,1,True,True,9173.09,EUROPE,23.04,SOUTHERN AMERICA,0.0
+Tecomella,Bignoniaceae,1,7,1,False,False,8.26,Asia,,Asia,
+Trochocarpa,Ericaceae,16,10,1,False,False,6.87,AUSTRALASIA,,AUSTRALASIA,
+Vesselowskya,Cunoniaceae,2,2,1,True,False,551.93,AUSTRALASIA,27.3,AUSTRALASIA,0.0

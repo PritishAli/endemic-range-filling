@@ -1,0 +1,10 @@
+area,regions,fossil_pairs,expected_if_always_there,share_once_occupied,lo,hi,lo_resampling_regions,hi_resampling_regions
+All regions,54,209,1178.471,0.177,0.143,0.214,0.123,0.239
+Europe,11,100,375.29,0.266,0.197,0.342,,
+Northern America,6,29,115.006,0.252,0.149,0.362,,
+Tropical Asia,5,22,125.385,0.175,0.102,0.252,,
+Temperate Asia,12,30,125.864,0.238,0.144,0.339,,
+Southern America,11,12,128.34,0.094,0.043,0.157,,
+Africa,4,1,79.055,0.013,0.0,0.039,,
+Australasia,5,15,229.531,0.065,0.027,0.11,,
+India and Himalaya,4,18,108.774,0.165,0.092,0.247,,

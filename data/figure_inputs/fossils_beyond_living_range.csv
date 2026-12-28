@@ -1,0 +1,1345 @@
+g,accepted_name,identified_name,collection_no,occurrence_no,early_interval,late_interval,max_ma,min_ma,cell,cont,out,outc,reference_no
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22933,130904,Miocene,,23.04,5.333,2329281,NORTHERN AMERICA,True,True,6788
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,21222,201513,Late Miocene,Early Pliocene,11.63,3.6,2136335,EUROPE,True,True,6512
+Sequoia,Sequoia,Sequoia langsdorfi,21222,201514,Late Miocene,Early Pliocene,11.63,3.6,2136335,EUROPE,True,True,6512
+Parrotia,Parrotia,Parrotia sp.,21224,201666,Tortonian,Messinian,11.63,5.333,2785902,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,21229,201702,Tortonian,Messinian,11.63,5.333,2785908,Asia,True,False,6513
+Corylopsis,Corylopsis,Corylopsis urselensis,21222,201733,Late Miocene,Early Pliocene,11.63,3.6,2136335,EUROPE,True,True,6512
+Eucommia,Eucommia,Eucommia eurpoaea,21222,201736,Late Miocene,Early Pliocene,11.63,3.6,2136335,EUROPE,True,True,6512
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,21234,201743,Tortonian,Messinian,11.63,5.333,2772948,Asia,True,False,6513
+Cyclocarya,Cyclocarya,Cyclocarya nucifera,21222,201782,Late Miocene,Early Pliocene,11.63,3.6,2136335,EUROPE,True,True,6512
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,21238,201795,Tortonian,Messinian,11.63,5.333,2785906,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,21239,201832,Tortonian,Messinian,11.63,5.333,2772948,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,21250,201880,Tortonian,Messinian,11.63,5.333,2772948,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,21265,202122,Tortonian,Messinian,11.63,5.333,2785908,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,21270,202211,Tortonian,Messinian,11.63,5.333,2785908,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22739,202304,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22740,202334,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22742,202342,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22744,202357,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22750,202392,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22751,202398,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22752,202402,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22754,202416,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Taiwania,Taiwania,Taiwania japonica,22755,202485,Late Miocene,,11.63,5.333,2785904,Asia,True,False,6513
+Tetracentron,Tetracentron,Tetracentron masuzawaense,22755,202498,Late Miocene,,11.63,5.333,2785904,Asia,True,False,6513
+Cyclocarya,Cyclocarya,Cyclocarya ezoana,22755,202523,Late Miocene,,11.63,5.333,2785904,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22786,202984,Miocene,Pliocene,23.04,2.58,2764305,Asia,True,False,6513
+Keteleeria,Keteleeria ezoana,Keteleeria ezoana,22787,202994,Miocene,Pliocene,23.04,2.58,2772935,Asia,True,False,6513
+Keteleeria,Keteleeria ezoana,Keteleeria ezoana,22788,203001,Miocene,Pliocene,23.04,2.58,2798855,Asia,True,False,6513
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22789,203012,Miocene,Pliocene,23.04,2.58,2768618,Asia,True,False,6513
+Sequoia,Sequoia affinis,Sequoia affinis,22789,203018,Miocene,Pliocene,23.04,2.58,2768618,Asia,True,False,6513
+Keteleeria,Keteleeria ezoana,Keteleeria ezoana,22796,203162,Miocene,Pliocene,23.04,2.58,2777256,Asia,True,False,6513
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22796,203166,Miocene,Pliocene,23.04,2.58,2777256,Asia,True,False,6513
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22796,203167,Miocene,Pliocene,23.04,2.58,2777256,Asia,True,False,6513
+Parrotia,Parrotia,Parrotia sp.,22796,203178,Miocene,Pliocene,23.04,2.58,2777256,Asia,True,False,6513
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22787,203321,Miocene,Pliocene,23.04,2.58,2772935,Asia,True,False,6513
+Sequoia,Sequoia affinis,Sequoia affinis,22787,203322,Miocene,Pliocene,23.04,2.58,2772935,Asia,True,False,6513
+Glyptostrobus,Glyptostrobus pensilis,Glyptostrobus pensilis,22820,203694,Miocene,,23.04,5.333,2850672,Asia,True,False,6513
+Metasequoia,Metasequoia disticha,Metasequoia disticha,22820,203695,Miocene,,23.04,5.333,2850672,Asia,True,False,6513
+Sequoia,Sequoia sempervirens,Sequoia sempervirens,22820,203696,Miocene,,23.04,5.333,2850672,Asia,True,False,6513
+Glyptostrobus,Glyptostrobus pensilis,Glyptostrobus pensilis,22827,203769,Late Miocene,Early Pliocene,11.63,3.6,2867963,Asia,True,False,6513
+Metasequoia,Metasequoia disticha,Metasequoia disticha,22827,203770,Late Miocene,Early Pliocene,11.63,3.6,2867963,Asia,True,False,6513
+Sequoia,Sequoia sempervirens,Sequoia sempervirens,22827,203771,Late Miocene,Early Pliocene,11.63,3.6,2867963,Asia,True,False,6513
+Cathaya,Cathaya,Cathaya abchasica,22778,203945,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Cathaya,Cathaya,Cathaya loehrii,22778,203946,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,22778,203948,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum helveticum,22778,203949,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Corylopsis,Corylopsis,Corylopsis urselensis,22778,204089,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Cyclocarya,Cyclocarya,Cyclocarya nucifera,22778,204093,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquata,22778,204102,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22778,204103,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Parrotia,Parrotia,Parrotia pristina,22778,204153,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Sequoia,Sequoia,Sequoia abietina,22778,204210,Piacenzian,,3.6,2.58,1998135,EUROPE,True,True,6556
+Corylopsis,Corylopsis,Corylopsis urselensis,22771,204259,Zanclean,Piacenzian,5.333,2.58,2024040,EUROPE,True,True,6556
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,22771,204265,Zanclean,Piacenzian,5.333,2.58,2024040,EUROPE,True,True,6556
+Pseudolarix,Pseudolarix,Pseudolarix schmidtgenii,22771,204288,Zanclean,Piacenzian,5.333,2.58,2024040,EUROPE,True,True,6556
+Sequoia,Sequoia,Sequoia abietina,22771,204295,Zanclean,Piacenzian,5.333,2.58,2024040,EUROPE,True,True,6556
+Cryptomeria,Cryptomeria,Cryptomeria rhenana,22780,204382,Piacenzian,,3.6,2.58,2028374,EUROPE,True,True,6556
+Sequoia,Sequoia,Sequoia abietina,22780,204415,Piacenzian,,3.6,2.58,2028374,EUROPE,True,True,6556
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22897,209064,Serravallian,,13.82,11.63,1998170,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,22897,209113,Serravallian,,13.82,11.63,1998170,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,22897,209124,Serravallian,,13.82,11.63,1998170,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,22897,209150,Serravallian,,13.82,11.63,1998170,EUROPE,True,True,6592
+Parrotia,Parrotia,Parrotia reidiana,22897,209157,Serravallian,,13.82,11.63,1998170,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22898,209287,Serravallian,,13.82,11.63,1998170,EUROPE,True,True,6592
+Eucommia,Eucommia,Eucommia europaea,22899,209416,Serravallian,,13.82,11.63,1985205,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,22899,209421,Serravallian,,13.82,11.63,1985205,EUROPE,True,True,6592
+Taiwania,Taiwania,Taiwania schaeferi,22899,209430,Serravallian,,13.82,11.63,1985205,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,22899,209483,Serravallian,,13.82,11.63,1985205,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,22899,209490,Serravallian,,13.82,11.63,1985205,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22928,209600,Serravallian,,13.82,11.63,1980883,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,22928,209601,Serravallian,,13.82,11.63,1980883,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,22929,209720,Serravallian,,13.82,11.63,1993845,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23303,211470,Middle Miocene,,15.98,11.63,1993851,EUROPE,True,True,6592
+Corylopsis,Corylopsis,Corylopsis urselensis,23025,211570,Serravallian,,13.82,11.63,1989528,EUROPE,True,True,6592
+Corylopsis,Corylopsis,Corylopsis urselensis,23042,211618,Serravallian,,13.82,11.63,1989528,EUROPE,True,True,6592
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,23330,211780,Late Oligocene,Early Miocene,27.3,15.98,2320654,NORTHERN AMERICA,True,True,6696
+Eucommia,Eucommia,Eucommia montana,23330,211783,Late Oligocene,Early Miocene,27.3,15.98,2320654,NORTHERN AMERICA,True,True,6696
+Dipteronia,Dipteronia,Dipteronia insignis,23330,211800,Late Oligocene,Early Miocene,27.3,15.98,2320654,NORTHERN AMERICA,True,True,6696
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum helveticum,23344,211985,Langhian,,15.98,13.82,1998162,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23045,229481,Serravallian,,13.82,11.63,1989530,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23045,229489,Serravallian,,13.82,11.63,1989530,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23348,229529,Serravallian,,13.82,11.63,1989530,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23348,229565,Serravallian,,13.82,11.63,1989530,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23046,229622,Serravallian,,13.82,11.63,1989530,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23355,229694,Serravallian,,13.82,11.63,1989530,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23355,229811,Serravallian,,13.82,11.63,1989530,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23049,230240,Langhian,,15.98,13.82,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23049,230246,Langhian,,15.98,13.82,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23049,230262,Langhian,,15.98,13.82,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23050,230263,Serravallian,,13.82,11.63,1993845,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23050,230278,Serravallian,,13.82,11.63,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23050,230286,Serravallian,,13.82,11.63,1993845,EUROPE,True,True,6592
+Parrotia,Parrotia,Parrotia reidiana,23052,230312,Langhian,,15.98,13.82,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23052,230313,Langhian,,15.98,13.82,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23052,230332,Langhian,,15.98,13.82,1993845,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23054,231558,Serravallian,,13.82,11.63,1993845,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23054,231612,Serravallian,,13.82,11.63,1993845,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23055,231684,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23055,231696,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23055,231724,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Parrotia,Parrotia,Parrotia reidiana,23055,231758,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23056,231803,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23056,231874,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Parrotia,Parrotia,Parrotia reidiana,23056,231880,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23056,231891,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23056,231926,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum helveticum,23056,231965,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23058,232260,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23058,232309,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23058,232315,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23058,232316,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23059,232448,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23059,232449,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23059,232494,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23060,232583,Langhian,,15.98,13.82,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23060,232589,Langhian,,15.98,13.82,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23060,232633,Langhian,,15.98,13.82,1993846,EUROPE,True,True,6592
+Parrotia,Parrotia,Parrotia reidiana,23060,232644,Langhian,,15.98,13.82,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23062,233883,Langhian,,15.98,13.82,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23062,233905,Langhian,,15.98,13.82,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23598,233966,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23598,233988,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23598,233998,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23608,234052,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23608,234057,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23609,234070,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23611,234157,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,23611,234199,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Paulownia,Paulownia,Paulownia cantalensis,23611,234215,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23611,234236,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23618,234512,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,23618,234559,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Corylopsis,Corylopsis,Corylopsis urselensis,23618,235486,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23618,235488,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Taiwania,Taiwania,Taiwania schaeferi,23618,235495,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23652,235537,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23652,235590,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23661,235972,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23661,235985,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23661,236140,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23666,236274,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23674,236842,Langhian,,15.98,13.82,2019778,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23676,236859,Langhian,,15.98,13.82,2019778,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23677,236977,Serravallian,,13.82,11.63,2019765,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,23677,237024,Serravallian,,13.82,11.63,2019765,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,23683,237097,Miocene,Middle Miocene,23.04,11.63,2002492,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,23683,237098,Miocene,Middle Miocene,23.04,11.63,2002492,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,23685,237131,Langhian,,15.98,13.82,1993847,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,23686,237166,Langhian,,15.98,13.82,1993847,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23894,243215,Early Miocene,,23.04,15.98,1735373,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23897,243319,Early Miocene,,23.04,15.98,1683510,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23906,243456,Early Miocene,,23.04,15.98,1968756,Asia,True,False,6571
+Metasequoia,Metasequoia,Metasequoia sp.,23906,243457,Early Miocene,,23.04,15.98,1968756,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus,Glyptostrobus oregonensis,23973,244142,Miocene,,23.04,5.333,2329281,NORTHERN AMERICA,True,True,6788
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,23973,244143,Miocene,,23.04,5.333,2329281,NORTHERN AMERICA,True,True,6788
+Pseudolarix,Pseudolarix,Pseudolarix americana,23973,244149,Miocene,,23.04,5.333,2329281,NORTHERN AMERICA,True,True,6788
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,23973,244170,Miocene,,23.04,5.333,2329281,NORTHERN AMERICA,True,True,6788
+Eucommia,Eucommia,Eucommia montana,23973,244179,Miocene,,23.04,5.333,2329281,NORTHERN AMERICA,True,True,6788
+Vauquelinia,Vauquelinia,Vauquelinia coloradensis,23973,244221,Miocene,,23.04,5.333,2329281,NORTHERN AMERICA,True,False,6788
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23907,244373,Early Miocene,,23.04,15.98,1761395,Asia,True,False,6571
+Metasequoia,Metasequoia,Metasequoia sp.,23907,244374,Early Miocene,,23.04,15.98,1761395,Asia,True,False,6571
+Cyclocarya,Cyclocarya,Cyclocarya sibirica,23907,244415,Early Miocene,,23.04,15.98,1761395,Asia,True,False,6571
+Eucommia,Eucommia,Eucommia europaea,23907,244437,Early Miocene,,23.04,15.98,1761395,Asia,True,False,6571
+Metasequoia,Metasequoia,Metasequoia sp.,23908,244493,Early Miocene,,23.04,15.98,1761395,Asia,True,False,6571
+Cyclocarya,Cyclocarya,Cyclocarya sibirica,23908,245415,Early Miocene,,23.04,15.98,1761395,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24078,245496,Middle Miocene,,15.98,11.63,1687813,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24081,245580,Middle Miocene,,15.98,11.63,1683647,Asia,True,False,6571
+Eucommia,Eucommia,Eucommia europaea,24094,246803,Late Miocene,,11.63,5.333,1804476,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24286,249282,Late Miocene,,11.63,5.333,1774252,Asia,True,False,6571
+Eucommia,Eucommia,Eucommia europaea,24286,249344,Late Miocene,,11.63,5.333,1774252,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24320,250263,Late Miocene,,11.63,5.333,1756976,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27011,283998,Serravallian,,13.82,11.63,1993847,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,27011,284010,Serravallian,,13.82,11.63,1993847,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27011,284013,Serravallian,,13.82,11.63,1993847,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27013,284035,Serravallian,,13.82,11.63,2002495,EUROPE,True,True,6592
+Cathaya,Cathaya,Cathaya bergeri,27013,284047,Serravallian,,13.82,11.63,2002495,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,27013,284060,Serravallian,,13.82,11.63,2002495,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27016,284133,Serravallian,,13.82,11.63,1998175,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27063,284996,Serravallian,,13.82,11.63,1998175,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,27063,285003,Serravallian,,13.82,11.63,1998175,EUROPE,True,True,6592
+Cathaya,Cathaya,Cathaya bergeri,27063,285009,Serravallian,,13.82,11.63,1998175,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27064,285011,Serravallian,Tortonian,13.82,7.246,1998175,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,27064,285012,Serravallian,Tortonian,13.82,7.246,1998175,EUROPE,True,True,6592
+Eucommia,Eucommia,Eucommia europaea,27277,286525,Messinian,Zanclean,7.246,3.6,1998175,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus nodulosa,27277,286533,Messinian,Zanclean,7.246,3.6,1998175,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,27278,286565,Serravallian,,13.82,11.63,1998175,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,27278,286568,Serravallian,,13.82,11.63,1998175,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27279,286571,Langhian,Serravallian,15.98,11.63,1998175,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,27279,286573,Langhian,Serravallian,15.98,11.63,1998175,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27279,286581,Langhian,Serravallian,15.98,11.63,1998175,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27376,287051,Serravallian,,13.82,11.63,1998175,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27376,287053,Serravallian,,13.82,11.63,1998175,EUROPE,True,True,6592
+Parrotia,Parrotia,Parrotia fagifolia,27377,287073,Serravallian,,13.82,11.63,2011125,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27378,287084,Langhian,,15.98,13.82,1998163,EUROPE,True,True,6592
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum helveticum,27378,287110,Langhian,,15.98,13.82,1998163,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,27379,287119,Serravallian,,13.82,11.63,1993848,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27379,287142,Serravallian,,13.82,11.63,1993848,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27381,287160,Serravallian,,13.82,11.63,2002497,EUROPE,True,True,6592
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum helveticum,27512,288238,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27512,288239,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,27512,288244,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,27512,288259,Serravallian,,13.82,11.63,1993846,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,27517,288308,Langhian,,15.98,13.82,1993853,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27515,288318,Serravallian,,13.82,11.63,1993853,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,27515,288330,Serravallian,,13.82,11.63,1993853,EUROPE,True,True,6592
+Cathaya,Cathaya,Cathaya cf. sp.,27519,288359,Langhian,,15.98,13.82,1972256,EUROPE,True,True,6592
+Pseudolarix,Pseudolarix,Pseudolarix schmidtgenii,27519,288393,Langhian,,15.98,13.82,1972256,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27520,288394,Langhian,,15.98,13.82,1980893,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27522,288411,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27523,288420,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,27523,288429,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27523,288433,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,27524,288451,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Parrotia,Parrotia,Parrotia reidiana,27524,288469,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27524,288494,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27526,288501,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27528,288521,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,27528,288524,Serravallian,,13.82,11.63,1993850,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27530,288542,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27530,288546,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,27530,288549,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,27530,288558,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27547,288834,Langhian,Serravallian,15.98,11.63,1993844,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27547,288838,Langhian,Serravallian,15.98,11.63,1993844,EUROPE,True,True,6592
+Sciadopitys,Sciadopitys,Sciadopitys tertiaria,27547,288841,Langhian,Serravallian,15.98,11.63,1993844,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,27547,288850,Langhian,Serravallian,15.98,11.63,1993844,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27548,288859,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27548,288868,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,27548,288880,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27551,288898,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,27551,288901,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27552,288921,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27552,288945,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,27552,288949,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Sequoia,Sequoia,Sequoia abietina,27553,288961,Langhian,Serravallian,15.98,11.63,1993845,EUROPE,True,True,6592
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27918,293144,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27919,293172,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27919,293181,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27920,293233,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27921,293250,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27921,293262,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27922,293291,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27923,293320,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27925,293344,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27925,293356,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27926,293389,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27927,293403,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27927,293415,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27928,293435,Late Miocene,,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27928,293443,Late Miocene,,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27929,293455,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27929,293461,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Corylopsis,Corylopsis,Corylopsis urselensis,27930,293475,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,27930,293486,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,27930,293503,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28044,293881,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28044,293891,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Corylopsis,Corylopsis,Corylopsis urselensis,28045,293902,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28045,293909,Tortonian,Messinian,11.63,5.333,2032635,EUROPE,True,True,7653
+Cyclocarya,Cyclocarya,Cyclocarya nucifera,28046,293932,Tortonian,Messinian,11.63,5.333,2019678,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28046,293939,Tortonian,Messinian,11.63,5.333,2019678,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28046,293983,Tortonian,Messinian,11.63,5.333,2019678,EUROPE,True,True,7653
+Eucommia,Eucommia,Eucommia europaea,28051,294020,Tortonian,Messinian,11.63,5.333,2019678,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28051,294040,Tortonian,Messinian,11.63,5.333,2019678,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28053,294075,Tortonian,Messinian,11.63,5.333,2019678,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28053,294087,Tortonian,Messinian,11.63,5.333,2019678,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28055,294112,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28056,294133,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28056,294145,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28057,294158,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28057,294173,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Eucommia,Eucommia,Eucommia europaea,28113,294372,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28113,294375,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28113,294391,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28115,294418,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28116,294437,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28116,294445,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28117,294462,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28117,294473,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28118,294489,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28118,294497,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Eucommia,Eucommia,Eucommia europaea,28131,294542,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Sequoia,Sequoia,Sequoia langsdorfi,28131,294555,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28133,294598,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28134,294720,Zanclean,,5.333,3.6,2023999,EUROPE,True,True,7695
+Sequoia,Sequoia,Sequoia langsdorfi,28134,294721,Zanclean,,5.333,3.6,2023999,EUROPE,True,True,7695
+Corylopsis,Corylopsis,Corylopsis spicata,28134,294753,Zanclean,,5.333,3.6,2023999,EUROPE,True,True,7695
+Corylopsis,Corylopsis,Corylopsis urselensis,28134,294754,Zanclean,,5.333,3.6,2023999,EUROPE,True,True,7695
+Cyclocarya,Cyclocarya,Cyclocarya crassa,28134,294758,Zanclean,,5.333,3.6,2023999,EUROPE,True,True,7695
+Cyclocarya,Cyclocarya,Cyclocarya nucifera,28134,294759,Zanclean,,5.333,3.6,2023999,EUROPE,True,True,7695
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28171,294833,Zanclean,Pliocene,5.333,2.58,2024000,EUROPE,True,True,7695
+Sequoia,Sequoia,Sequoia langsdorfi,28171,294834,Zanclean,Pliocene,5.333,2.58,2024000,EUROPE,True,True,7695
+Corylopsis,Corylopsis,Corylopsis urselensis,28171,294977,Zanclean,Pliocene,5.333,2.58,2024000,EUROPE,True,True,7695
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28197,295009,Zanclean,Piacenzian,5.333,2.58,2032637,EUROPE,True,True,7695
+Sequoia,Sequoia,Sequoia langsdorfi,28197,295013,Zanclean,Piacenzian,5.333,2.58,2032637,EUROPE,True,True,7695
+Corylopsis,Corylopsis,Corylopsis urselensis,28197,295024,Zanclean,Piacenzian,5.333,2.58,2032637,EUROPE,True,True,7695
+Sequoia,Sequoia,Sequoia langsdorfi,28198,295080,Piacenzian,,3.6,2.58,2023999,EUROPE,True,True,7695
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28280,296821,Burdigalian,,20.45,15.98,2110466,EUROPE,True,True,7762
+Sequoia,Sequoia,Sequoia sp.,28280,296822,Burdigalian,,20.45,15.98,2110466,EUROPE,True,True,7762
+Cyclocarya,Cyclocarya,Cyclocarya crassa,28280,296829,Burdigalian,,20.45,15.98,2110466,EUROPE,True,True,7762
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,28280,296830,Burdigalian,,20.45,15.98,2110466,EUROPE,True,True,7762
+Corylopsis,Corylopsis,Corylopsis urselensis,28280,297701,Burdigalian,,20.45,15.98,2110466,EUROPE,True,True,7762
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,28281,299021,Burdigalian,,20.45,15.98,2110466,EUROPE,True,True,7762
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28282,299043,Burdigalian,,20.45,15.98,2110466,EUROPE,True,True,7762
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,28282,299046,Burdigalian,,20.45,15.98,2110466,EUROPE,True,True,7762
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28283,299290,Burdigalian,,20.45,15.98,2106146,EUROPE,True,True,7762
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,28283,299292,Burdigalian,,20.45,15.98,2106146,EUROPE,True,True,7762
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28284,299330,Burdigalian,,20.45,15.98,2106146,EUROPE,True,True,7762
+Keteleeria,Keteleeria,Keteleeria sp.,28443,299839,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Sciadopitys,Sciadopitys,Sciadopitys sp.,28443,299840,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Sequoia,Sequoia,Sequoia sp.,28443,299842,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Cryptomeria,Cryptomeria,Cryptomeria sp.,28443,299843,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,28443,299844,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Corylopsis,Corylopsis,Corylopsis sp.,28443,299863,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Eucommia,Eucommia,Eucommia sp.,28443,299864,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,28442,299921,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Sequoia,Sequoia,Sequoia langsdorfi,28442,299922,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28442,299923,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Parrotia,Parrotia,Parrotia fagifolia,28442,299968,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Eucommia,Eucommia,Eucommia ulmoides,28442,299970,Langhian,Serravallian,15.98,11.63,2058704,EUROPE,True,True,7838
+Sequoia,Sequoia,Sequoia langsdorfi,28114,338235,Tortonian,Messinian,11.63,5.333,2032637,EUROPE,True,True,7653
+Schinopsis,Schinopsis,Schinopsis patagonica n. sp.,32098,340310,Early Miocene,Late Miocene,23.04,5.333,6861480,SOUTHERN AMERICA,True,False,8630
+Sequoia,Sequoia,Sequoia chilensis,32464,344549,Early Miocene,Late Miocene,23.04,5.333,6584964,SOUTHERN AMERICA,True,True,8753
+Sequoia,Sequoia,Sequoia chilensis,32461,344553,Early Miocene,Late Miocene,23.04,5.333,6584964,SOUTHERN AMERICA,True,True,8753
+Sequoia,Sequoia,Sequoia chilensis,32460,344558,Early Miocene,Late Miocene,23.04,5.333,6584964,SOUTHERN AMERICA,True,True,8753
+Glyptostrobus,Glyptostrobus,Glyptostrobus oregonensis,27525,370652,Serravallian,,13.82,11.63,2614327,NORTHERN AMERICA,True,True,7581
+Sequoiadendron,Sequoiadendron,Sequoiadendron chaneyi,35278,372685,Miocene,,23.04,5.333,2476151,NORTHERN AMERICA,True,False,9497
+Keteleeria,Keteleeria,Keteleeria heterophylloides,35412,374778,Middle Miocene,,15.98,11.63,2791435,NORTHERN AMERICA,True,True,9565
+Glyptostrobus,Glyptostrobus,Glyptostrobus oregonensis,35412,374780,Middle Miocene,,15.98,11.63,2791435,NORTHERN AMERICA,True,True,9565
+Parrotia,Parrotia,Parrotia sp.,22744,384232,Langhian,Messinian,15.98,5.333,2794550,Asia,True,False,6513
+Keteleeria,Keteleeria,Keteleeria sp.,40985,421563,Pleistocene,,2.58,0.0117,2740947,EUROPE,True,True,11043
+Cathaya,Cathaya,Cathaya sp.,40809,421572,Middle Pleistocene,,0.774,0.129,2736620,EUROPE,True,True,11043
+Keteleeria,Keteleeria,Keteleeria sp.,40809,421573,Middle Pleistocene,,0.774,0.129,2736620,EUROPE,True,True,11043
+Parrotia,Parrotia,Parrotia pristina,42673,436673,Middle Pleistocene,,0.774,0.129,2386847,EUROPE,True,True,11350
+Sciadopitys,Sciadopitys,Sciadopitys sp.,45451,461277,Middle Miocene,,15.98,11.63,1533431,Asia,True,False,11836
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,46225,466890,MN 5,,15.98,13.82,2214106,EUROPE,True,True,12335
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,46327,466958,Miocene,,23.04,5.333,2209787,EUROPE,True,True,12335
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,56300,540010,Zanclean,,5.333,3.6,2643374,Asia,True,False,15167
+Sequoia,Sequoia,Sequoia sp.,56300,540011,Zanclean,,5.333,3.6,2643374,Asia,True,False,15167
+Metasequoia,Metasequoia disticha,Metasequoia disticha,101021,901711,Piacenzian,,3.6,2.58,2734065,Asia,True,False,34517
+Glyptostrobus,Glyptostrobus pensilis,Glyptostrobus pensilis,101021,901712,Piacenzian,,3.6,2.58,2734065,Asia,True,False,34517
+Corylopsis,Corylopsis,Corylopsis sp.,116623,976995,Aquitanian,,23.04,20.45,2568834,Asia,True,False,37562
+Trochodendron,Trochodendron,Trochodendron sp.,116623,977003,Aquitanian,,23.04,20.45,2568834,Asia,True,False,37562
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,116625,977038,Burdigalian,,20.45,15.98,2568834,Asia,True,False,37562
+Sequoia,Sequoia,Sequoia sp.,116625,977039,Burdigalian,,20.45,15.98,2568834,Asia,True,False,37562
+Sequoia,Sequoia,Sequoia sp.,113705,1052038,Burdigalian,,20.45,15.98,2289091,Asia,True,False,42176
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,113705,1052042,Burdigalian,,20.45,15.98,2289091,Asia,True,False,42176
+Sciadopitys,Sciadopitys,Sciadopitys sp.,22712,1197531,Piacenzian,,3.6,2.58,3245489,NORTHERN AMERICA,True,True,50409
+Quintinia,Quintinia,Quintinia sp.,166707,1259520,Early Pleistocene,Middle Pleistocene,2.58,0.129,6851103,AUSTRALASIA,True,False,54586
+Quintinia,Quintinia,Quintinia psilatispora,166707,1259599,Early Pleistocene,Middle Pleistocene,2.58,0.129,6851103,AUSTRALASIA,True,False,54586
+Austrocedrus,Austrocedrus tasmanica,Austrocedrus tasmanica,167314,1259826,Late Oligocene,Early Miocene,27.3,15.98,6846800,AUSTRALASIA,True,True,54590
+Keteleeria,Keteleeria,Keteleeria sp.,168063,1265158,Early Pliocene,,5.333,3.6,2863642,Asia,True,False,54799
+Quintinia,Quintinia tasmanensis,Quintinia tasmanensis n. sp.,166707,1267446,Early Pleistocene,Middle Pleistocene,2.58,0.129,6851103,AUSTRALASIA,True,False,55130
+Longetia,Longetia,Longetia sp.,168747,1268606,Late Pleistocene,Holocene,0.129,0.0,5568068,AUSTRALASIA,True,False,54577
+Longetia,Longetia,Longetia sp.,168749,1268684,Late Pleistocene,Holocene,0.129,0.0,5568068,AUSTRALASIA,True,False,54577
+Longetia,Longetia,Longetia sp.,168750,1268756,Late Pleistocene,Holocene,0.129,0.0,5568068,AUSTRALASIA,True,False,54577
+Longetia,Longetia,Longetia sp.,168751,1268837,Late Pleistocene,Holocene,0.129,0.0,5568068,AUSTRALASIA,True,False,54577
+Longetia,Longetia,Longetia sp.,168752,1268910,Late Pleistocene,Holocene,0.129,0.0,5568068,AUSTRALASIA,True,False,54577
+Longetia,Longetia,Longetia sp.,168753,1268976,Late Pleistocene,Holocene,0.129,0.0,5568068,AUSTRALASIA,True,False,54577
+Halfordia,Halfordia,Halfordia sp.,168889,1269915,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,True,55190
+Longetia,Longetia,Longetia sp.,168889,1269923,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,False,55190
+Phyllocladus,Phyllocladus,Phyllocladus spp.,168891,1270138,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,False,55190
+Halfordia,Halfordia,Halfordia sp.,168891,1270146,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,True,55190
+Longetia,Longetia,Longetia sp.,168891,1270152,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,False,55190
+Phyllocladus,Phyllocladus,Phyllocladus spp.,168892,1270276,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,False,55190
+Longetia,Longetia,Longetia sp.,168893,1270378,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,False,55190
+Longetia,Longetia,Longetia sp.,168896,1270567,Middle Pleistocene,Holocene,0.774,0.0,5568068,AUSTRALASIA,True,False,55190
+Longetia,Longetia,Longetia sp.,168904,1270694,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,False,55190
+Longetia,Longetia,Longetia sp.,168918,1270871,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,False,55190
+Longetia,Longetia,Longetia sp.,168924,1271008,Pleistocene,,2.58,0.0117,5568068,AUSTRALASIA,True,False,55190
+Microcachrys,Microcachrys,Microcachrys type,169164,1272924,Early Miocene,,23.04,15.98,7028522,AUSTRALASIA,True,False,55233
+Microcachrys,Microcachrys,Microcachrys type,169166,1272953,Early Miocene,,23.04,15.98,7028522,AUSTRALASIA,True,False,55233
+Microcachrys,Microcachrys novaezelandiae,Microcachrys novaezelandiae n. sp.,169981,1284501,Late Oligocene,Early Miocene,27.3,15.98,7058745,AUSTRALASIA,True,False,55630
+Gymnostoma,Gymnostoma,Gymnostoma sp.,169981,1284726,Late Oligocene,Early Miocene,27.3,15.98,7058745,AUSTRALASIA,True,False,55644
+Beauprea,Beauprea,Beauprea indet.,172830,1293728,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,True,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172832,1293811,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172833,1293902,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172837,1294087,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172867,1294259,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172868,1294353,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172870,1294443,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172873,1294706,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172874,1294810,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172876,1295081,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172877,1295194,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172878,1295287,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Beauprea,Beauprea,Beauprea indet.,172879,1295363,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,True,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172879,1295381,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172880,1295461,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Beauprea,Beauprea,Beauprea indet.,172881,1295537,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,True,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172881,1295562,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172882,1295666,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Beauprea,Beauprea,Beauprea indet.,172883,1295750,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,True,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172883,1295774,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Stirlingia,Stirlingia,Stirlingia <Conospermeae>,172884,1295877,Early Pleistocene,,2.58,0.774,6613490,AUSTRALASIA,True,False,55377
+Sciadopitys,Sciadopitys,Sciadopitys sp.,126605,1372317,Serravallian,,13.82,11.63,2688278,NORTHERN AMERICA,True,True,62831
+Keteleeria,Keteleeria ezoana,Keteleeria ezoana,222791,1578035,Miocene,,23.04,5.333,2833406,Asia,True,False,78394
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,222791,1578041,Miocene,,23.04,5.333,2833406,Asia,True,False,78394
+Eucommia,Eucommia nipponica,Eucommia nipponica n. sp.,222791,1578048,Miocene,,23.04,5.333,2833406,Asia,True,False,78394
+Geijera,Geijera siwalica,Geijera siwalica,222797,1578242,Middle Miocene,,15.98,11.63,3148074,Asia,True,False,78400
+Koompassia,Koompassia suraikholaensis,Koompassia suraikholaensis n. sp.,222975,1579118,Miocene,Pliocene,23.04,2.58,3225873,Asia,True,False,78400
+Mussaendopsis,Mussaendopsis suborbiculatus,Mussaendopsis suborbiculatus n. sp.,223320,1581037,Late Miocene,,11.63,5.333,3238846,Asia,True,False,78497
+Pseudolarix,Pseudolarix,Pseudolarix japonica,223816,1584036,Early Miocene,Middle Miocene,23.04,11.63,2422897,Asia,True,False,78641
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,223816,1584095,Early Miocene,Middle Miocene,23.04,11.63,2422897,Asia,True,False,78641
+Metasequoia,Metasequoia disticha,Metasequoia disticha,223816,1584101,Early Miocene,Middle Miocene,23.04,11.63,2422897,Asia,True,False,78641
+Sequoia,Sequoia,Sequoia chinensis,223816,1584109,Early Miocene,Middle Miocene,23.04,11.63,2422897,Asia,True,False,78641
+Dendrokingstonia,Dendrokingstonia palaeonervosa,Dendrokingstonia palaeonervosa n. sp.,224500,1588592,Middle Miocene,,15.98,11.63,3156722,Asia,True,False,80622
+Eugeissona,Eugeissona,Eugeissona sp.,227926,1612068,Miocene,,23.04,5.333,3791679,Asia,True,False,82996
+Sciadopitys,Sciadopitys,Sciadopitys sp.,231784,1634778,Miocene,,23.04,5.333,2519869,NORTHERN AMERICA,True,True,85766
+Sciadopitys,Sciadopitys,Sciadopitys sp.,231798,1634875,Miocene,,23.04,5.333,2480991,NORTHERN AMERICA,True,True,85766
+Sciadopitys,Sciadopitys,Sciadopitys sp.,231824,1635011,Miocene,,23.04,5.333,2480991,NORTHERN AMERICA,True,True,85766
+Sciadopitys,Sciadopitys,Sciadopitys sp.,231825,1635046,Miocene,,23.04,5.333,2524190,NORTHERN AMERICA,True,True,85766
+Sciadopitys,Sciadopitys,Sciadopitys sp.,231826,1635067,Miocene,,23.04,5.333,2519869,NORTHERN AMERICA,True,True,85766
+Sciadopitys,Sciadopitys,Sciadopitys sp.,231834,1635117,Miocene,,23.04,5.333,2658039,NORTHERN AMERICA,True,True,85766
+Sciadopitys,Sciadopitys,Sciadopitys sp.,231835,1635135,Miocene,,23.04,5.333,2658039,NORTHERN AMERICA,True,True,85766
+Cathaya,Cathaya,Cathaya sp.,232112,1637822,Pliocene,,5.333,2.58,2490376,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232121,1637957,Pliocene,,5.333,2.58,2624290,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232122,1637993,Pliocene,,5.333,2.58,2624290,EUROPE,True,True,86154
+Keteleeria,Keteleeria,Keteleeria sp.,232122,1637994,Pliocene,,5.333,2.58,2624290,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232124,1638099,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232125,1638139,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Mortoniodendron,Mortoniodendron,Mortoniodendron sp.,232125,1638171,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232126,1638200,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232144,1638284,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232145,1638325,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232146,1638362,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Platycarya,Platycarya,Platycarya sp.,232147,1638421,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Cathaya,Cathaya,Cathaya sp.,232148,1638445,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Mortoniodendron,Mortoniodendron,Mortoniodendron sp.,232148,1638481,Pliocene,,5.333,2.58,2624292,EUROPE,True,True,86154
+Platycarya,Platycarya platycaryoides,Platycarya platycaryoides,231824,1642973,Miocene,,23.04,5.333,2480991,NORTHERN AMERICA,True,True,85766
+Platycarya,Platycarya platycaryoides,Platycarya platycaryoides,231798,1643042,Miocene,,23.04,5.333,2480991,NORTHERN AMERICA,True,True,85766
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,10802,130954,Wasatchian,,56.0,51.1,2303480,NORTHERN AMERICA,True,True,4023
+Platycarya,Platycarya americana,Platycarya americana,10802,130955,Wasatchian,,56.0,51.1,2303480,NORTHERN AMERICA,True,True,19407
+Platycarya,Platycarya americana,Platycarya americana,10802,130960,Wasatchian,,56.0,51.1,2303480,NORTHERN AMERICA,True,True,4023
+Platycarya,Platycarya americana,Platycarya americana,10802,130962,Wasatchian,,56.0,51.1,2303480,NORTHERN AMERICA,True,True,19407
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10805,130971,Clarkforkian,,57.5,56.0,2234366,NORTHERN AMERICA,True,True,4023
+Platycarya,Platycarya americana,Platycarya americana,10807,130985,Wasatchian,,56.0,51.1,2178215,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10803,130989,Clarkforkian,,57.5,56.0,2230055,NORTHERN AMERICA,True,True,4023
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,10803,130991,Clarkforkian,,57.5,56.0,2230055,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10803,130992,Clarkforkian,,57.5,56.0,2230055,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10808,130996,Clarkforkian,,57.5,56.0,2230054,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10809,131001,Clarkforkian,,57.5,56.0,2230054,NORTHERN AMERICA,True,True,4023
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,10810,131008,Clarkforkian,,57.5,56.0,2212774,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10810,131010,Clarkforkian,,57.5,56.0,2212774,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10811,131019,Clarkforkian,,57.5,56.0,2225741,NORTHERN AMERICA,True,True,4023
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,10811,131023,Clarkforkian,,57.5,56.0,2225741,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10811,131024,Clarkforkian,,57.5,56.0,2225741,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10965,132237,Wasatchian,,56.0,51.1,2225741,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10965,132239,Wasatchian,,56.0,51.1,2225741,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10966,132243,Wasatchian,,56.0,51.1,2238686,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10967,132248,Clarkforkian,,57.5,56.0,2221418,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10968,132249,Clarkforkian,,57.5,56.0,2230054,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10968,132253,Clarkforkian,,57.5,56.0,2230054,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10969,132258,Clarkforkian,,57.5,56.0,2230048,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10969,132262,Clarkforkian,,57.5,56.0,2230048,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10970,132266,Clarkforkian,,57.5,56.0,2225728,NORTHERN AMERICA,True,True,4023
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,10970,132269,Clarkforkian,,57.5,56.0,2225728,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10970,132271,Clarkforkian,,57.5,56.0,2225728,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10975,132302,Clarkforkian,,57.5,56.0,2230048,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10977,132307,Clarkforkian,,57.5,56.0,2152287,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10979,132312,Wasatchian,,56.0,51.1,2195486,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10981,132318,Clarkforkian,,57.5,56.0,2186846,NORTHERN AMERICA,True,True,4023
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,10981,132320,Clarkforkian,,57.5,56.0,2186846,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10981,132321,Clarkforkian,,57.5,56.0,2186846,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10983,132326,Clarkforkian,,57.5,56.0,2208443,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10983,132330,Clarkforkian,,57.5,56.0,2208443,NORTHERN AMERICA,True,True,4023
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,10984,132333,Clarkforkian,,57.5,56.0,2208440,NORTHERN AMERICA,True,True,4023
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,10984,132334,Clarkforkian,,57.5,56.0,2208440,NORTHERN AMERICA,True,True,4023
+Platycarya,Platycarya,Platycarya castaneopsis,11318,135488,Lostcabinian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11319,135634,Lostcabinian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11326,135646,Lostcabinian,,56.0,51.1,2376857,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11327,135656,Lostcabinian,,56.0,51.1,2372538,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11328,135663,Lostcabinian,,56.0,51.1,2372538,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11331,135673,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11332,135680,Torrejonian,,63.4,60.9,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11333,135685,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11333,135688,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11333,135689,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11334,135693,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11334,135696,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11335,135701,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11336,135710,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11336,135714,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11337,135729,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11338,135743,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11339,135756,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11340,135762,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11340,135763,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11340,135764,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11341,135769,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11341,135771,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11341,135775,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11342,135783,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11343,135797,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11344,135818,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11344,135820,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11345,135830,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11345,135832,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11346,135838,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11346,135840,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11347,135847,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11347,135849,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11348,135854,Clarkforkian,,57.5,56.0,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11348,135856,Clarkforkian,,57.5,56.0,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11348,135857,Clarkforkian,,57.5,56.0,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11349,135863,Graybullian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11349,135869,Graybullian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11350,135876,Graybullian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11350,135879,Graybullian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11351,135884,Torrejonian,,63.4,60.9,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11351,135888,Torrejonian,,63.4,60.9,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11351,135891,Torrejonian,,63.4,60.9,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11352,135899,Clarkforkian,,57.5,56.0,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11352,135902,Clarkforkian,,57.5,56.0,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11352,135905,Clarkforkian,,57.5,56.0,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11354,135928,Lostcabinian,,56.0,51.1,2372536,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11354,135929,Lostcabinian,,56.0,51.1,2372536,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11355,135932,Clarkforkian,,57.5,56.0,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11355,135933,Clarkforkian,,57.5,56.0,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11356,135942,Clarkforkian,,57.5,56.0,2363903,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11357,135945,Graybullian,,56.0,51.1,2355260,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11358,135947,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11359,135950,Puercan,,66.0,63.4,2368223,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11359,135954,Puercan,,66.0,63.4,2368223,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11360,135959,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11361,135978,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11361,135979,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11361,135980,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11361,135983,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11362,135989,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11362,135991,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11362,135992,Tiffanian,,60.9,57.5,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11363,136004,Graybullian,,56.0,51.1,2381196,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11364,136013,Graybullian,,56.0,51.1,2381196,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11365,136022,Graybullian,,56.0,51.1,2381196,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11366,136024,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11366,136026,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11366,136029,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11367,136035,Torrejonian,,63.4,60.9,2329332,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11367,136036,Torrejonian,,63.4,60.9,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11367,136037,Torrejonian,,63.4,60.9,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11368,136042,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11368,136044,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11368,136047,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11368,136048,Puercan,,66.0,63.4,2329332,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11370,136059,Graybullian,,56.0,51.1,2381196,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11370,136066,Graybullian,,56.0,51.1,2381196,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11372,136083,Clarkforkian,,57.5,56.0,2337971,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11372,136085,Clarkforkian,,57.5,56.0,2337971,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11372,136086,Clarkforkian,,57.5,56.0,2337971,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11372,136088,Clarkforkian,,57.5,56.0,2337971,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11373,136100,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11373,136102,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11373,136103,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11373,136105,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11374,136116,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11374,136122,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11376,136137,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11376,136139,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11377,136145,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11377,136148,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11377,136151,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11378,136161,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11378,136164,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11379,136177,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11379,136178,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11379,136179,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11420,136204,Clarkforkian,,57.5,56.0,2355259,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11420,136208,Clarkforkian,,57.5,56.0,2355259,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11420,136215,Clarkforkian,,57.5,56.0,2355259,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11380,136224,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11380,136226,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11380,136228,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11382,136245,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11383,136254,Tiffanian,,60.9,57.5,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11384,136259,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11384,136261,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11384,136262,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11386,136265,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11386,136269,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11386,136272,Clarkforkian,,57.5,56.0,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11387,136278,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11389,136284,Puercan,,66.0,63.4,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11390,136295,Wasatchian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11394,136353,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11395,136362,Graybullian,,56.0,51.1,2359581,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11395,136366,Graybullian,,56.0,51.1,2359581,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11395,136371,Graybullian,,56.0,51.1,2359581,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11396,136381,Graybullian,,56.0,51.1,2359582,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11396,136382,Graybullian,,56.0,51.1,2359582,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11396,136384,Graybullian,,56.0,51.1,2359582,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11398,136398,Graybullian,,56.0,51.1,2359581,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11400,136406,Graybullian,,56.0,51.1,2363903,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11400,136409,Graybullian,,56.0,51.1,2363903,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11401,136416,Puercan,,66.0,63.4,2381184,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11401,136420,Puercan,,66.0,63.4,2381184,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11401,136421,Puercan,,66.0,63.4,2381184,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11402,136426,Torrejonian,,63.4,60.9,2381172,NORTHERN AMERICA,True,True,4163
+Eucommia,Eucommia,Eucommia serrata,11402,136430,Torrejonian,,63.4,60.9,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11403,136441,Tiffanian,,60.9,57.5,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11403,136442,Tiffanian,,60.9,57.5,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11404,136449,Lostcabinian,,56.0,51.1,2372536,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11406,136452,Graybullian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11406,136454,Graybullian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11406,136458,Graybullian,,56.0,51.1,2381184,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11436,136580,Graybullian,,56.0,51.1,2359581,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11444,136593,Clarkforkian,,57.5,56.0,2372545,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11445,136599,Clarkforkian,,57.5,56.0,2372545,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11445,136600,Clarkforkian,,57.5,56.0,2372545,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11454,136643,Lostcabinian,,56.0,51.1,2355259,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11456,136666,Graybullian,,56.0,51.1,2355259,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11458,136676,Clarkforkian,,57.5,56.0,2376865,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11459,136680,Clarkforkian,,57.5,56.0,2368224,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11460,136694,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11460,136696,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11461,136711,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11461,136712,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11462,136722,Lostcabinian,,56.0,51.1,2372537,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11463,136732,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11464,136757,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11464,136759,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11465,136771,Lostcabinian,,56.0,51.1,2355259,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11465,136773,Lostcabinian,,56.0,51.1,2355259,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11466,136793,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11466,136795,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11467,136814,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11467,136817,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11468,136828,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11469,136844,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11469,136846,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11470,136865,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11471,136879,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11471,136881,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11472,136888,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11473,136900,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11474,136906,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11475,136923,Graybullian,,56.0,51.1,2368222,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11475,136925,Graybullian,,56.0,51.1,2368222,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11476,136928,Graybullian,,56.0,51.1,2355262,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11476,136929,Graybullian,,56.0,51.1,2355262,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11477,136935,Graybullian,,56.0,51.1,2368222,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11477,136936,Graybullian,,56.0,51.1,2368222,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11477,136939,Graybullian,,56.0,51.1,2368222,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11478,136944,Tiffanian,,60.9,57.5,2355259,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11479,136948,Lostcabinian,,56.0,51.1,2372536,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11479,136954,Lostcabinian,,56.0,51.1,2372536,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11480,136959,Lostcabinian,,56.0,51.1,2376857,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11481,136971,Lostcabinian,,56.0,51.1,2376857,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11484,136984,Lostcabinian,,56.0,51.1,2372536,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11485,136990,Lostcabinian,,56.0,51.1,2381160,NORTHERN AMERICA,True,True,4163
+Cyclocarya,Cyclocarya,Cyclocarya <sp. 1>,11485,136991,Lostcabinian,,56.0,51.1,2381160,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11486,137021,Graybullian,,56.0,51.1,2363893,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11489,137025,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11490,137034,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11490,137036,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11493,137046,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11495,137053,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11495,137054,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11496,137061,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11496,137063,Graybullian,,56.0,51.1,2368223,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11498,137080,Lostcabinian,,56.0,51.1,2376857,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopsis,11499,137086,Lostcabinian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11502,137092,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11502,137096,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11503,137103,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11504,137106,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,11505,137108,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,11506,137110,Graybullian,,56.0,51.1,2381172,NORTHERN AMERICA,True,True,4163
+Cercidiphyllum,Cercidiphyllum obtritum,Cercidiphyllum obtritum,11537,137164,Lutetian,Bartonian,48.07,37.71,2143455,NORTHERN AMERICA,True,True,4170
+Cercidiphyllum,Cercidiphyllum obtritum,Cercidiphyllum obtritum,11538,137187,Lutetian,Bartonian,48.07,37.71,2143455,NORTHERN AMERICA,True,True,4170
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,21218,201484,Thanetian,,59.24,56.0,2002318,EUROPE,True,True,6504
+Sequoia,Sequoia,Sequoia sp.,21218,201485,Thanetian,,59.24,56.0,2002318,EUROPE,True,True,6504
+Tapiscia,Tapiscia,Tapiscia occidentalis,21220,202437,Middle Eocene,,48.07,37.71,2333514,NORTHERN AMERICA,True,True,6510
+Platycarya,Platycarya richardsoni,Petrophiloides richardsoni,21249,202776,Ypresian,,56.0,48.07,2032552,EUROPE,True,True,6528
+Corylopsis,Corylopsis venablesi,Corylopsis venablesi n. sp.,21249,202818,Ypresian,,56.0,48.07,2032552,EUROPE,True,True,6528
+Platycarya,Platycarya richardsoni,Petrophiloides richardsoni,22801,203425,Ypresian,,56.0,48.07,1993688,EUROPE,True,True,6528
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum apocynoides,22812,203472,Ypresian,,56.0,48.07,1989356,EUROPE,True,True,6528
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioeldii,22833,203913,Early Paleocene,,66.0,61.66,1845375,NORTHERN AMERICA,True,True,1198
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,22833,203914,Early Paleocene,,66.0,61.66,1845375,NORTHERN AMERICA,True,True,1198
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,22833,203915,Early Paleocene,,66.0,61.66,1845375,NORTHERN AMERICA,True,True,1198
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,22834,203924,Early Paleocene,,66.0,61.66,1845375,NORTHERN AMERICA,True,True,1198
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22844,204587,Rupelian,,33.9,27.3,1648858,Asia,True,False,6571
+Sequoia,Sequoia,Sequoia sp.,22844,204588,Rupelian,,33.9,27.3,1648858,Asia,True,False,6571
+Metasequoia,Metasequoia,Metasequoia sp.,22844,204589,Rupelian,,33.9,27.3,1648858,Asia,True,False,6571
+Cyclocarya,Cyclocarya,Cyclocarya sibirica,22844,204608,Rupelian,,33.9,27.3,1648858,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22849,204633,Rupelian,,33.9,27.3,1683438,Asia,True,False,6571
+Metasequoia,Metasequoia,Metasequoia sp.,22849,204634,Rupelian,,33.9,27.3,1683438,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22886,204675,Rupelian,,33.9,27.3,1670469,Asia,True,False,6571
+Metasequoia,Metasequoia,Metasequoia sp.,22886,204676,Rupelian,,33.9,27.3,1670469,Asia,True,False,6571
+Pseudolarix,Pseudolarix,Pseudolarix sp.,22886,204677,Rupelian,,33.9,27.3,1670469,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22888,204697,Chattian,,27.3,23.04,1709555,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,22889,204731,Chattian,,27.3,23.04,1709555,Asia,True,False,6571
+Sequoia,Sequoia,Sequoia sp.,22889,204733,Chattian,,27.3,23.04,1709555,Asia,True,False,6571
+Eucommia,Eucommia,Eucommia europaea,22889,204759,Chattian,,27.3,23.04,1709555,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,22890,204783,Priabonian,,37.71,33.9,2212536,NORTHERN AMERICA,True,True,6584
+Platycarya,Platycarya,Platycarya cf. pseudobrauni,22890,204788,Priabonian,,37.71,33.9,2212536,NORTHERN AMERICA,True,True,6584
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,10744,204806,Priabonian,,37.71,33.9,2212536,NORTHERN AMERICA,True,True,6584
+Platycarya,Platycarya,Platycarya cf. pseudobrauni,10744,204810,Priabonian,,37.71,33.9,2212536,NORTHERN AMERICA,True,True,6584
+Platycarya,Platycarya,Platycarya cf. pseudobrauni,22895,204844,Priabonian,,37.71,33.9,2212536,NORTHERN AMERICA,True,True,6584
+Sequoia,Sequoia,Sequoia sp.,22907,204982,Chattian,,27.3,23.04,1709555,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,22966,206110,Priabonian,,37.71,33.9,2212536,NORTHERN AMERICA,True,True,6584
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,23001,206425,Priabonian,,37.71,33.9,2212536,NORTHERN AMERICA,True,True,6584
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23114,207906,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Sequoia,Sequoia,Sequoia langsdorfi,23114,207907,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23663,236110,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Sequoia,Sequoia,Sequoia langsdorfi,23663,236111,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23669,236567,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Sequoia,Sequoia,Sequoia langsdorfi,23669,236568,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Corylopsis,Corylopsis,Corylopsis cf. pauciflora,23669,236743,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23673,236851,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Sequoia,Sequoia,Sequoia langsdorfi,23673,236852,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23781,238870,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,23782,238897,Chattian,,27.3,23.04,1605851,Asia,True,False,6571
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,23793,239092,Oligocene,,33.9,23.04,2303369,NORTHERN AMERICA,True,True,6760
+Paulownia,Paulownia,Paulownia columbiana,23793,239113,Oligocene,,33.9,23.04,2303369,NORTHERN AMERICA,True,True,6760
+Platycarya,Platycarya richardsoni,Petrophiloides richardsoni,22806,239640,Ypresian,,56.0,48.07,2002333,EUROPE,True,True,6528
+Eucommia,Eucommia,Eucommia europaea,23888,243042,Chattian,,27.3,23.04,1735469,Asia,True,False,6571
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,23891,243105,Chattian,,27.3,23.04,1735469,Asia,True,False,6571
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,23995,244582,Middle Eocene,,48.07,37.71,2631589,NORTHERN AMERICA,True,True,6791
+Vauquelinia,Vauquelinia exigua,Vauquelinia exigua n. sp.,23995,244601,Middle Eocene,,48.07,37.71,2631589,NORTHERN AMERICA,True,False,6791
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,23996,244606,Middle Eocene,,48.07,37.71,2631589,NORTHERN AMERICA,True,True,6791
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,23997,244628,Middle Eocene,,48.07,37.71,2631589,NORTHERN AMERICA,True,True,6791
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,23998,244654,Middle Eocene,,48.07,37.71,2631589,NORTHERN AMERICA,True,True,6791
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,23999,244675,Middle Eocene,,48.07,37.71,2631589,NORTHERN AMERICA,True,True,6791
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,24000,244694,Middle Eocene,,48.07,37.71,2631589,NORTHERN AMERICA,True,True,6791
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,24002,244733,Middle Eocene,,48.07,37.71,2635909,NORTHERN AMERICA,True,True,6791
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,24012,244818,Middle Eocene,,48.07,37.71,2640227,NORTHERN AMERICA,True,True,6791
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,24013,245132,Middle Eocene,,48.07,37.71,2627268,NORTHERN AMERICA,True,True,6791
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,24089,245702,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24089,245703,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24090,245705,Middle Eocene,,48.07,37.71,2588520,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24087,245931,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24130,246421,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24143,246520,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia magnifica,Sequoia magnifica,24145,246542,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24154,246614,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia,Sequoia sp.,24155,246630,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24156,246656,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia,Sequoia sp.,24156,246657,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24157,246682,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,11455,247072,Lostcabinian,,56.0,51.1,2355259,NORTHERN AMERICA,True,True,4163
+Platycarya,Platycarya,Platycarya castaneopis,11455,247074,Lostcabinian,,56.0,51.1,2355259,NORTHERN AMERICA,True,True,4163
+Sequoia,Sequoia,Sequoia abietina,24179,247258,Chattian,,27.3,23.04,2006820,EUROPE,True,True,6836
+Pseudolarix,Pseudolarix,Pseudolarix schmidtgenii,24184,247357,Chattian,,27.3,23.04,2006808,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,24184,247373,Chattian,,27.3,23.04,2006808,EUROPE,True,True,6836
+Pseudolarix,Pseudolarix,Pseudolarix schmidtgenii,24185,247376,Chattian,,27.3,23.04,2019776,EUROPE,True,True,6836
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24196,247480,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,24198,247488,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia affinis,Sequoia affinis,24209,247760,Chadronian,,37.0,33.9,2644737,NORTHERN AMERICA,True,False,5095
+Dipteronia,Dipteronia,Dipteronia insignis,24209,247838,Chadronian,,37.0,33.9,2644737,NORTHERN AMERICA,True,True,5095
+Athyana,Athyana,Athyana haydenii,24209,247839,Chadronian,,37.0,33.9,2644737,NORTHERN AMERICA,True,True,5095
+Keteleeria,Keteleeria,Keteleeria hoehnei,24183,249224,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Pseudolarix,Pseudolarix,Pseudolarix schmidtgenii,24183,249229,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24183,249231,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,24183,249232,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,24185,249269,Chattian,,27.3,23.04,2019776,EUROPE,True,True,6836
+Eucommia,Eucommia,Eucommia sp.,24209,249521,Chadronian,,37.0,33.9,2644737,NORTHERN AMERICA,True,True,6868
+Dipteronia,Dipteronia,Dipteronia brownii,24209,249527,Chadronian,,37.0,33.9,2644737,NORTHERN AMERICA,True,True,6868
+Sequoia,Sequoia,Sequoia abietina,24314,249624,Rupelian,Late Oligocene,33.9,23.04,1980887,EUROPE,True,True,6871
+Platycarya,Platycarya,Platycarya castaneopsis,11484,250180,Lostcabinian,,56.0,51.1,2372536,NORTHERN AMERICA,True,True,4163
+Dipteronia,Dipteronia,Dipteronia insignis,21389,250632,Bridgerian,,51.1,45.9,2601505,NORTHERN AMERICA,True,True,4749
+Athyana,Athyana,Athyana balli,21389,250633,Bridgerian,,51.1,45.9,2601505,NORTHERN AMERICA,True,True,4749
+Sequoia,Sequoia affinis,Sequoia cf. affinis,24417,250740,Early Eocene,,56.0,48.07,2640359,NORTHERN AMERICA,True,False,4749
+Keteleeria,Keteleeria,Keteleeria hoehnei,24533,251798,Chattian,,27.3,23.04,2002495,EUROPE,True,True,6836
+Keteleeria,Keteleeria,Keteleeria hoehnei,24534,251817,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24534,251823,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,24534,251824,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24953,257478,Torrejonian,,63.4,60.9,2251633,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,24954,257486,Torrejonian,,63.4,60.9,2251633,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24954,257491,Torrejonian,,63.4,60.9,2251633,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,24957,257537,Torrejonian,,63.4,60.9,2251633,NORTHERN AMERICA,True,True,7941
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,24957,257542,Torrejonian,,63.4,60.9,2251633,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,24962,257595,Torrejonian,,63.4,60.9,2255953,NORTHERN AMERICA,True,True,7941
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,24962,257601,Torrejonian,,63.4,60.9,2255953,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24962,257602,Torrejonian,,63.4,60.9,2255953,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,24965,257609,Torrejonian,,63.4,60.9,2251633,NORTHERN AMERICA,True,True,7941
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,24965,257624,Torrejonian,,63.4,60.9,2251633,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,24965,257625,Torrejonian,,63.4,60.9,2251633,NORTHERN AMERICA,True,True,7941
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,25005,257806,Puercan,,66.0,63.4,2277554,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,25006,257810,Puercan,,66.0,63.4,2260273,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,25009,257815,Puercan,,66.0,63.4,2264594,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,25010,257819,Puercan,,66.0,63.4,2255953,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,25012,257829,Puercan,,66.0,63.4,2260273,NORTHERN AMERICA,True,True,7941
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24922,258804,Rupelian,Chattian,33.9,23.04,2019749,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24923,259043,Rupelian,Chattian,33.9,23.04,2019749,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24925,259061,Rupelian,Chattian,33.9,23.04,2019749,EUROPE,True,True,6993
+Sequoia,Sequoia,Sequoia abietina,24925,259097,Rupelian,Chattian,33.9,23.04,2019749,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24977,259107,Rupelian,Chattian,33.9,23.04,2019749,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24978,259117,Rupelian,Chattian,33.9,23.04,2019749,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24979,259144,Rupelian,Chattian,33.9,23.04,2015429,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24982,259177,Rupelian,Chattian,33.9,23.04,2015429,EUROPE,True,True,6993
+Sequoia,Sequoia,Sequoia abietina,24982,259185,Rupelian,Chattian,33.9,23.04,2015429,EUROPE,True,True,6993
+Cyclocarya,Cyclocarya,Cyclocarya brownii,21372,259383,Clarkforkian,,57.5,56.0,2234382,NORTHERN AMERICA,True,True,4741
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24983,259762,Rupelian,Chattian,33.9,23.04,2015429,EUROPE,True,True,6993
+Regnellidium,Regnellidium,Regnellidium turgaicum,24983,259773,Rupelian,Chattian,33.9,23.04,2015429,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,24984,259814,Rupelian,Chattian,33.9,23.04,2002470,EUROPE,True,True,6993
+Sequoia,Sequoia,Sequoia abietina,24986,259830,Rupelian,Chattian,33.9,23.04,2011109,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25001,259845,Rupelian,Chattian,33.9,23.04,2011107,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25002,259870,Rupelian,Chattian,33.9,23.04,2011107,EUROPE,True,True,6993
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,25499,263632,Puercan,,66.0,63.4,2277554,NORTHERN AMERICA,True,True,7941
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25003,266042,Rupelian,Chattian,33.9,23.04,2011107,EUROPE,True,True,6993
+Sequoia,Sequoia,Sequoia abietina,25003,266044,Rupelian,Chattian,33.9,23.04,2011107,EUROPE,True,True,6993
+Sequoia,Sequoia,Sequoia abietina,25574,266112,Rupelian,Chattian,33.9,23.04,2019748,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25574,266115,Rupelian,Chattian,33.9,23.04,2019748,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25575,266132,Rupelian,Chattian,33.9,23.04,2019748,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25578,266158,Rupelian,Chattian,33.9,23.04,2019749,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25581,266164,Rupelian,Chattian,33.9,23.04,2015428,EUROPE,True,True,6993
+Sequoia,Sequoia,Sequoia abietina,25581,266180,Rupelian,Chattian,33.9,23.04,2015428,EUROPE,True,True,6993
+Sequoia,Sequoia,Sequoia abietina,25583,266208,Rupelian,Chattian,33.9,23.04,2019747,EUROPE,True,True,6993
+Platycarya,Platycarya richardsoni,Petrophiloides richardsonii n. sp.,22811,266895,Ypresian,,56.0,48.07,2002329,EUROPE,True,True,72299
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25586,274539,Rupelian,Chattian,33.9,23.04,2019747,EUROPE,True,True,6993
+Athrotaxis,Athrotaxis,Athrotaxis couttsiae,25591,274546,Rupelian,Chattian,33.9,23.04,2015426,EUROPE,True,True,6993
+Sequoia,Sequoia,Sequoia abietina,26508,277167,Chattian,,27.3,23.04,1998175,EUROPE,True,True,6836
+Pseudolarix,Pseudolarix,Pseudolarix schmidtgenii,26509,277181,Chattian,,27.3,23.04,1998172,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,26510,277188,Chattian,,27.3,23.04,1998172,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,26513,277217,Chattian,,27.3,23.04,1980891,EUROPE,True,True,6836
+Glyptostrobus,Glyptostrobus,Glyptostrobus europaeaus,26514,277224,Chattian,,27.3,23.04,1993851,EUROPE,True,True,6836
+Cryptomeria,Cryptomeria,Cryptomeria rhenana,26515,279963,Chattian,,27.3,23.04,1993850,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,26515,279964,Chattian,,27.3,23.04,1993850,EUROPE,True,True,6836
+Glyptostrobus,Glyptostrobus,Glyptostrobus brevisiliquatus,26748,279982,Chattian,,27.3,23.04,1989528,EUROPE,True,True,6836
+Glyptostrobus,Glyptostrobus,Glyptostrobus europaeaus,26748,279983,Chattian,,27.3,23.04,1989528,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,26748,279984,Chattian,,27.3,23.04,1989528,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia abietina,26750,280012,Chattian,,27.3,23.04,2006815,EUROPE,True,True,6836
+Sequoia,Sequoia,Sequoia langsdorfi,26765,280189,Chattian,Aquitanian,27.3,20.45,2024095,EUROPE,True,True,7397
+Cyclocarya,Cyclocarya,Cyclocarya cyclocarpa,26765,280193,Chattian,Aquitanian,27.3,20.45,2024095,EUROPE,True,True,7397
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,26765,284479,Chattian,Aquitanian,27.3,20.45,2024095,EUROPE,True,True,7397
+Sequoiadendron,Sequoiadendron fordi,Araucarites sternbergi,27778,291075,Bartonian,,41.03,37.71,2036859,EUROPE,True,True,7622
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,27778,291078,Bartonian,,41.03,37.71,2036859,EUROPE,True,True,7622
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,27663,291337,Priabonian,,37.71,33.9,2032540,EUROPE,True,True,7610
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,27665,291495,Rupelian,Chattian,33.9,23.04,2041155,EUROPE,True,True,7611
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28632,298000,Tiffanian,,60.9,57.5,2484864,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28633,298001,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28636,298002,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28638,298003,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28639,298004,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28641,298005,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28643,298006,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28683,298007,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum <BB34-52>,28636,298049,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum <BB34-52>,28640,298050,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum <BB34-52>,28643,298051,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28634,298081,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28632,298161,Tiffanian,,60.9,57.5,2484864,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28633,298162,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28634,298163,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28635,298164,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28636,298165,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28637,298166,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28638,298167,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28640,298168,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28641,298169,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28643,298170,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28644,298171,Tiffanian,,60.9,57.5,2471902,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28655,298172,Clarkforkian,,57.5,56.0,2523729,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28660,298173,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28662,298174,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28663,298175,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28664,298176,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28669,298177,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28671,298178,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28672,298179,Clarkforkian,,57.5,56.0,2532371,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28683,298180,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28696,298181,Early Eocene,,56.0,48.07,2532372,NORTHERN AMERICA,True,True,7696
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,28698,298182,Early Eocene,,56.0,48.07,2532372,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28647,298280,Clarkforkian,,57.5,56.0,2510768,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28653,298281,Clarkforkian,,57.5,56.0,2510776,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28656,298282,Late Paleocene,,59.24,56.0,2506448,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28657,298283,Clarkforkian,,57.5,56.0,2532373,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28659,298284,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28660,298285,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28661,298286,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28662,298287,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28668,298288,Clarkforkian,,57.5,56.0,2528053,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28669,298289,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28671,298290,Clarkforkian,,57.5,56.0,2532372,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28672,298291,Clarkforkian,,57.5,56.0,2532371,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28674,298292,Clarkforkian,,57.5,56.0,2515095,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28678,298293,Clarkforkian,,57.5,56.0,2515095,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28680,298294,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28681,298295,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28682,298296,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28683,298297,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28685,298298,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28686,298299,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28687,298300,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28688,298301,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28689,298302,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28690,298303,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28691,298304,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28692,298305,Clarkforkian,,57.5,56.0,2510777,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28728,298306,Wasatchian,,56.0,51.1,2489183,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28731,298307,Wasatchian,,56.0,51.1,2493504,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28733,298308,Wasatchian,,56.0,51.1,2493504,NORTHERN AMERICA,True,True,7696
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,28734,298309,Wasatchian,,56.0,51.1,2493504,NORTHERN AMERICA,True,True,7696
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,28656,298390,Late Paleocene,,59.24,56.0,2506448,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28701,298507,Wasatchian,,56.0,51.1,2502145,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28702,298508,Wasatchian,,56.0,51.1,2502146,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28703,298509,Wasatchian,,56.0,51.1,2502146,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28713,298510,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28715,298511,Wasatchian,,56.0,51.1,2493503,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28719,298512,Wasatchian,,56.0,51.1,2497823,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28720,298513,Wasatchian,,56.0,51.1,2497823,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28721,298514,Wasatchian,,56.0,51.1,2489184,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28722,298515,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28723,298516,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28724,298517,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28725,298518,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28729,298519,Wasatchian,,56.0,51.1,2497823,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28733,298520,Wasatchian,,56.0,51.1,2493504,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28735,298521,Wasatchian,,56.0,51.1,2493501,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28736,298522,Wasatchian,,56.0,51.1,2493501,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28737,298523,Wasatchian,,56.0,51.1,2489184,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28708,298524,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28709,298525,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28710,298526,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28711,298527,Wasatchian,,56.0,51.1,2497819,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28712,298528,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28713,298529,Wasatchian,,56.0,51.1,2502141,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28721,298530,Wasatchian,,56.0,51.1,2489184,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya,Platycarya castaneopsis,28739,298601,Wasatchian,,56.0,51.1,2519414,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya,Platycarya castaneopsis,28740,298602,Wasatchian,,56.0,51.1,2471901,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya,Platycarya castaneopsis,28741,298603,Wasatchian,,56.0,51.1,2467582,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya,Platycarya castaneopsis,28743,298604,Wasatchian,,56.0,51.1,2506454,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya,Platycarya castaneopsis,28740,298644,Wasatchian,,56.0,51.1,2471901,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya,Platycarya castaneopsis,28740,298826,Wasatchian,,56.0,51.1,2471901,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28908,300402,Wasatchian,,56.0,51.1,2497819,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28909,300403,Wasatchian,,56.0,51.1,2493503,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28910,300404,Wasatchian,,56.0,51.1,2497823,NORTHERN AMERICA,True,True,7696
+Platycarya,Platycarya americana,Platycarya americana,28911,300405,Wasatchian,,56.0,51.1,2489184,NORTHERN AMERICA,True,True,7696
+Haplorhus,Haplorhus medranoensis,Haplorhus medranoensis n. sp.,31519,335918,Oligocene,,33.9,23.04,3698904,NORTHERN AMERICA,True,True,9386
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,31643,336835,Rupelian,,33.9,27.3,2045681,EUROPE,True,True,8522
+Sequoiadendron,Sequoiadendron fordi,Araucarites sternbergi,24106,337887,Lutetian,,48.07,41.03,2036856,EUROPE,True,True,6818
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,24106,337888,Lutetian,,48.07,41.03,2036856,EUROPE,True,True,6818
+Sequoiadendron,Sequoiadendron fordi,Araucarites sternbergi,24107,337954,Lutetian,,48.07,41.03,2036858,EUROPE,True,True,6818
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,24107,337955,Lutetian,,48.07,41.03,2036858,EUROPE,True,True,6818
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,24108,337985,Lutetian,,48.07,41.03,2036858,EUROPE,True,True,6818
+Sequoiadendron,Sequoiadendron fordi,Araucarites sternbergi,24109,338020,Bartonian,,41.03,37.71,2023888,EUROPE,True,True,6818
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,24109,338022,Bartonian,,41.03,37.71,2023888,EUROPE,True,True,6818
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,25463,340759,Puercan,,66.0,63.4,2255952,NORTHERN AMERICA,True,True,7941
+Pelliciera,Pelliciera,Pelliciera sp.,32283,342784,Oligocene,Late Oligocene,33.9,23.04,3716557,SOUTHERN AMERICA,True,False,8693
+Pelliciera,Pelliciera,Pelliciera sp.,32284,342789,Oligocene,Late Oligocene,33.9,23.04,3716557,SOUTHERN AMERICA,True,False,8693
+Pelliciera,Pelliciera,Pelliciera sp.,32285,342792,Oligocene,Late Oligocene,33.9,23.04,3716557,SOUTHERN AMERICA,True,False,8693
+Pelliciera,Pelliciera,Pelliciera sp.,32287,342799,Oligocene,Late Oligocene,33.9,23.04,3716557,SOUTHERN AMERICA,True,False,8693
+Pelliciera,Pelliciera,Pelliciera sp.,32286,342809,Oligocene,Late Oligocene,33.9,23.04,3716557,SOUTHERN AMERICA,True,False,8693
+Pelliciera,Pelliciera,Pelliciera sp.,32292,342879,Oligocene,Late Oligocene,33.9,23.04,3716557,SOUTHERN AMERICA,True,False,8693
+Pelliciera,Pelliciera,Pelliciera sp.,32297,342976,Oligocene,Late Oligocene,33.9,23.04,3712245,SOUTHERN AMERICA,True,False,8693
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,25460,343626,Puercan,,66.0,63.4,2255952,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,25427,343637,Puercan,,66.0,63.4,2260273,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,25440,343645,Puercan,,66.0,63.4,2260273,NORTHERN AMERICA,True,True,7941
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum ellipticum,25440,343654,Puercan,,66.0,63.4,2260273,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,25451,343695,Puercan,,66.0,63.4,2260273,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,25466,343709,Puercan,,66.0,63.4,2255951,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioeldii,10670,349097,Early Paleocene,,66.0,61.66,1845375,NORTHERN AMERICA,True,True,1198
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,34417,363327,Paleocene,,66.0,56.0,2096051,NORTHERN AMERICA,True,True,8995
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,34887,368778,Paleocene,,66.0,56.0,1897267,NORTHERN AMERICA,True,True,9357
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,34887,368779,Paleocene,,66.0,56.0,1897267,NORTHERN AMERICA,True,True,9357
+Fokienia,Fokienia,Fokienia catenulata,34887,368781,Paleocene,,66.0,56.0,1897267,NORTHERN AMERICA,True,True,9357
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum genesevianum n. sp.,34887,368783,Paleocene,,66.0,56.0,1897267,NORTHERN AMERICA,True,True,9357
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum flexuosum,34887,368784,Paleocene,,66.0,56.0,1897267,NORTHERN AMERICA,True,True,9357
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum cuneatum,34887,368785,Paleocene,,66.0,56.0,1897267,NORTHERN AMERICA,True,True,9357
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,34887,368786,Paleocene,,66.0,56.0,1897267,NORTHERN AMERICA,True,True,9357
+Tapiscia,Tapiscia,Tapiscia serrata,34887,368788,Paleocene,,66.0,56.0,1897267,NORTHERN AMERICA,True,True,9357
+Metasequoia,Metasequoia,Metasequoia sp.,35220,371659,Early Oligocene,,33.9,27.3,2350796,NORTHERN AMERICA,True,True,2582
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,35220,371662,Early Oligocene,,33.9,27.3,2350796,NORTHERN AMERICA,True,True,2582
+Dipteronia,Dipteronia,Dipteronia sp.,35220,371695,Early Oligocene,,33.9,27.3,2350796,NORTHERN AMERICA,True,True,2582
+Metasequoia,Metasequoia,Metasequoia sp.,35221,371702,Early Oligocene,,33.9,27.3,2329197,NORTHERN AMERICA,True,True,2582
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,35221,371709,Early Oligocene,,33.9,27.3,2329197,NORTHERN AMERICA,True,True,2582
+Parrotia,Parrotia brevipetiolata,Parrotia brevipetiolata,35221,371710,Early Oligocene,,33.9,27.3,2329197,NORTHERN AMERICA,True,True,2582
+Metasequoia,Metasequoia,Metasequoia sp.,35235,372123,Early Oligocene,,33.9,27.3,2333515,NORTHERN AMERICA,True,True,2582
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,35235,372126,Early Oligocene,,33.9,27.3,2333515,NORTHERN AMERICA,True,True,2582
+Parrotia,Parrotia brevipetiolata,Parrotia brevipetiolata,35235,372127,Early Oligocene,,33.9,27.3,2333515,NORTHERN AMERICA,True,True,2582
+Metasequoia,Metasequoia,Metasequoia sp.,35236,372165,Early Oligocene,,33.9,27.3,2333514,NORTHERN AMERICA,True,True,2582
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,35236,372168,Early Oligocene,,33.9,27.3,2333514,NORTHERN AMERICA,True,True,2582
+Metasequoia,Metasequoia,Metasequoia sp.,35238,372290,Early Oligocene,,33.9,27.3,2376716,NORTHERN AMERICA,True,True,2582
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,35238,372296,Early Oligocene,,33.9,27.3,2376716,NORTHERN AMERICA,True,True,2582
+Metasequoia,Metasequoia,Metasequoia sp.,35269,372563,Early Oligocene,,33.9,27.3,2355124,NORTHERN AMERICA,True,True,2582
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,35269,372567,Early Oligocene,,33.9,27.3,2355124,NORTHERN AMERICA,True,True,2582
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,35334,373242,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,35334,373247,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,35335,373253,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Pseudolarix,Pseudolarix,Pseudolarix americana,35335,373256,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,35335,373258,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,35336,373259,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Pseudolarix,Pseudolarix,Pseudolarix americana,35336,373262,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,35336,373267,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,35337,373269,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Pseudolarix,Pseudolarix,Pseudolarix americana,35337,373272,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,35338,373277,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Pseudolarix,Pseudolarix,Pseudolarix americana,35338,373280,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,35338,373283,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,35347,373337,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Pseudolarix,Pseudolarix,Pseudolarix americcana,35347,373339,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Eucommia,Eucommia,Eucommia serrata,35347,373342,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Cercidiphyllum,Cercidiphyllum elongatum,Cercidiphyllum elongatum,35347,373351,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,35348,373360,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Eucommia,Eucommia,Eucommia serrata,35348,373364,Early Eocene,,56.0,48.07,2363829,NORTHERN AMERICA,True,True,9533
+Sequoia,Sequoia magnifica,Sequoia magnifica,35583,377348,Middle Eocene,,48.07,37.71,2381160,NORTHERN AMERICA,True,False,6815
+Sequoia,Sequoia couttsiae,Sequoia couttsiae,23316,384617,Thanetian,,59.24,56.0,1993679,EUROPE,True,True,6528
+Pseudolarix,Pseudolarix,Pseudolarix schmidtgenii,26264,384644,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Keteleeria,Keteleeria,Keteleeria hoehnei,26264,384646,Chattian,,27.3,23.04,2002494,EUROPE,True,True,6836
+Cercidiphyllum,Cercidiphyllum crenatum,Cercidiphyllum crenatum,27569,385498,Rupelian,,33.9,27.3,2320633,NORTHERN AMERICA,True,True,7539
+Vauquelinia,Vauquelinia,Vauquelinia sp.,27569,385509,Rupelian,,33.9,27.3,2320633,NORTHERN AMERICA,True,False,7539
+Athyana,Athyana,Athyana haydenii,39837,411925,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Sequoia,Sequoia affinis,Sequoia affinis,39837,411926,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,False,5095
+Sequoia,Sequoia,Sequoia sp.,39837,411927,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,False,5095
+Lomatia,Lomatia,Lomatia sp.,39837,411944,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Dipteronia,Dipteronia,Dipteronia insignis,39837,411970,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Athyana,Athyana,Athyana haydenii,39839,412000,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Sequoia,Sequoia affinis,Sequoia affinis,39839,412001,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,False,5095
+Sequoia,Sequoia,Sequoia sp.,39839,412002,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,False,5095
+Lomatia,Lomatia,Lomatia sp.,39839,412017,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Athyana,Athyana,Athyana haydenii,39849,412096,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Sequoia,Sequoia affinis,Sequoia affinis,39849,412097,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,False,5095
+Sequoia,Sequoia,Sequoia sp.,39849,412098,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,False,5095
+Lomatia,Lomatia,Lomatia sp.,39849,412115,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Athyana,Athyana,Athyana haydenii,39851,412147,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Sequoia,Sequoia affinis,Sequoia affinis,39851,412148,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,False,5095
+Sequoia,Sequoia,Sequoia sp.,39851,412149,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,False,5095
+Dipteronia,Dipteronia,Dipteronia insignis,39851,412179,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Dipteronia,Dipteronia,Dipteronia sp.,39851,412180,Late Eocene,Early Oligocene,37.71,27.3,2644737,NORTHERN AMERICA,True,True,5095
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,39899,412611,Paleocene,,66.0,56.0,2601537,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40059,414149,Paleocene,,66.0,56.0,2588566,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,40061,414154,Paleocene,,66.0,56.0,2588566,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40061,414159,Paleocene,,66.0,56.0,2588566,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40085,414261,Paleocene,,66.0,56.0,2433064,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,40094,414441,Paleocene,,66.0,56.0,2221383,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum articum,40094,414451,Paleocene,,66.0,56.0,2221383,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40094,414453,Paleocene,,66.0,56.0,2221383,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,40098,414471,Paleocene,,66.0,56.0,2221383,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum articum,40098,414476,Paleocene,,66.0,56.0,2221383,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40098,414478,Paleocene,,66.0,56.0,2221383,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40100,414486,Paleocene,,66.0,56.0,2221383,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40103,414503,Paleocene,,66.0,56.0,2234369,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40104,414508,Paleocene,,66.0,56.0,2290458,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40132,414710,Paleocene,,66.0,56.0,2523708,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum articum,40140,414719,Paleocene,,66.0,56.0,2519388,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40146,414767,Paleocene,,66.0,56.0,2389822,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40275,415625,Paleocene,,66.0,56.0,2221383,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40389,416459,Paleocene,,66.0,56.0,2199825,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,40390,416876,Paleocene,,66.0,56.0,2230037,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum articum,40390,416878,Paleocene,,66.0,56.0,2230037,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40535,417927,Paleocene,,66.0,56.0,2506469,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,40740,419458,Paleocene,,66.0,56.0,2268859,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,40741,419460,Paleocene,,66.0,56.0,2268860,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40742,419462,Paleocene,,66.0,56.0,2255873,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,40745,419466,Paleocene,,66.0,56.0,2255929,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40745,419471,Paleocene,,66.0,56.0,2255929,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40745,419472,Paleocene,,66.0,56.0,2255929,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40746,419476,Paleocene,,66.0,56.0,2255930,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,40775,419776,Paleocene,,66.0,56.0,2389817,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,40775,419777,Paleocene,,66.0,56.0,2389817,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40775,419783,Paleocene,,66.0,56.0,2389817,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40775,419784,Paleocene,,66.0,56.0,2389817,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40778,419802,Paleocene,,66.0,56.0,2355251,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,40780,419805,Paleocene,,66.0,56.0,2376853,NORTHERN AMERICA,True,True,10820
+Amentotaxus,Amentotaxus,Amentotaxus campbelli,40781,419807,Paleocene,,66.0,56.0,2316373,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40782,419809,Paleocene,,66.0,56.0,2255929,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40847,420292,Paleocene,,66.0,56.0,2337995,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40885,420705,Paleocene,,66.0,56.0,2333677,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40885,420706,Paleocene,,66.0,56.0,2333677,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40886,420774,Paleocene,,66.0,56.0,2333688,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40888,420777,Paleocene,,66.0,56.0,2333677,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40891,420812,Paleocene,,66.0,56.0,2273160,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40931,420935,Paleocene,,66.0,56.0,2273160,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40932,421006,Paleocene,,66.0,56.0,2273160,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,40935,421134,Paleocene,,66.0,56.0,2268858,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,40935,421140,Paleocene,,66.0,56.0,2268858,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,40940,421168,Paleocene,,66.0,56.0,2389829,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,40940,421169,Paleocene,,66.0,56.0,2389829,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,40940,421170,Paleocene,,66.0,56.0,2389829,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,41183,423045,Paleocene,,66.0,56.0,2731143,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,41188,423051,Paleocene,,66.0,56.0,2748427,NORTHERN AMERICA,True,True,10820
+Sequoia,Sequoia,Sequoia sp.,42636,435811,Bartonian,,41.03,37.71,2036859,EUROPE,True,True,11344
+Sequoia,Sequoia,Sequoia sp.,42641,436373,Bartonian,,41.03,37.71,2036859,EUROPE,True,True,11344
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,43147,440904,Paleocene,,66.0,56.0,2748427,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,43147,440905,Paleocene,,66.0,56.0,2748427,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,43160,440999,Paleocene,,66.0,56.0,2752746,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,43161,441013,Paleocene,,66.0,56.0,2411415,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,43252,441520,Paleocene,,66.0,56.0,2169541,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,43253,441522,Paleocene,,66.0,56.0,2173852,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum articum,43284,441540,Paleocene,,66.0,56.0,2277579,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,43301,441683,Paleocene,,66.0,56.0,2368255,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,43309,441759,Paleocene,,66.0,56.0,2519388,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,43311,441762,Paleocene,,66.0,56.0,2510775,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,43313,441768,Paleocene,,66.0,56.0,2156528,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,43313,441770,Paleocene,,66.0,56.0,2156528,NORTHERN AMERICA,True,True,10820
+Cryptomeria,Cryptomeria,Cryptomeria sp.,45449,461201,Late Eocene,,37.71,33.9,1533431,Asia,True,False,11836
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,46089,465632,Paleocene,,66.0,56.0,1823813,NORTHERN AMERICA,True,True,2997
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,46089,465633,Paleocene,,66.0,56.0,1823813,NORTHERN AMERICA,True,True,2997
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,48177,482952,Puercan,,66.0,63.4,2277563,NORTHERN AMERICA,True,True,7941
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,48178,482953,Puercan,,66.0,63.4,2277563,NORTHERN AMERICA,True,True,7941
+Eucommia,Eucommia,Eucommia serrata,52826,519457,Paleocene,,66.0,56.0,2744106,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,52928,519991,Paleocene,,66.0,56.0,2445963,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,52932,520000,Paleocene,,66.0,56.0,2739783,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,52936,520018,Puercan,Torrejonian,66.0,60.9,2757061,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,52953,520052,Paleocene,,66.0,56.0,2644744,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,52964,520109,Paleocene,,66.0,56.0,2554004,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53003,520314,Paleocene,,66.0,56.0,2545363,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53004,520316,Paleocene,,66.0,56.0,2554003,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53016,520339,Paleocene,,66.0,56.0,2562644,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53017,520343,Paleocene,,66.0,56.0,2558326,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53018,520346,Paleocene,,66.0,56.0,2554005,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53068,520544,Paleocene,,66.0,56.0,2627449,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53070,520552,Early Eocene,,56.0,48.07,2614466,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53072,520569,Paleocene,,66.0,56.0,2636110,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53076,520578,Paleocene,,66.0,56.0,2558307,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53076,520581,Paleocene,,66.0,56.0,2558307,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,14805,520965,Puercan,,66.0,63.4,2389819,NORTHERN AMERICA,True,True,829
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53526,521719,Paleocene,,66.0,56.0,2277472,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53530,521734,Early Paleocene,,66.0,61.66,2294803,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53535,521743,Paleocene,,66.0,56.0,2281849,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53537,521747,Paleocene,,66.0,56.0,2281845,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53538,521749,Paleocene,,66.0,56.0,2212745,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53600,521943,Paleocene,,66.0,56.0,2191150,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53601,521946,Paleocene,,66.0,56.0,2217064,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53603,521954,Paleocene,,66.0,56.0,2286185,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53605,521957,Early Paleocene,,66.0,61.66,2221352,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53605,521958,Early Paleocene,,66.0,61.66,2221352,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53605,521959,Early Paleocene,,66.0,61.66,2221352,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53607,521962,Early Paleocene,,66.0,61.66,2619181,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53608,521966,Paleocene,,66.0,56.0,2286160,NORTHERN AMERICA,True,True,10820
+Fokienia,Fokienia,Fokienia catenulata,53686,522095,Early Paleocene,,66.0,61.66,2264559,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53688,522103,Early Paleocene,,66.0,61.66,2255929,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53691,522109,Early Paleocene,,66.0,61.66,2260249,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53692,522123,Early Paleocene,,66.0,61.66,2251609,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53838,527482,Paleocene,,66.0,56.0,2286165,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53838,527483,Paleocene,,66.0,56.0,2286165,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53839,527488,Paleocene,,66.0,56.0,2251582,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53840,527489,Early Paleocene,,66.0,61.66,2255929,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53842,527492,Paleocene,,66.0,56.0,2273199,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53843,527494,Paleocene,,66.0,56.0,2260195,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53844,527496,Early Paleocene,,66.0,61.66,2264565,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53845,527498,Paleocene,,66.0,56.0,2251609,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53845,527499,Paleocene,,66.0,56.0,2251609,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53846,527501,Paleocene,,66.0,56.0,2234340,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53846,527504,Paleocene,,66.0,56.0,2234340,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53942,528221,Paleocene,,66.0,56.0,2234334,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53942,528225,Paleocene,,66.0,56.0,2234334,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53945,528229,Early Paleocene,,66.0,61.66,2307775,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53945,528230,Early Paleocene,,66.0,61.66,2307775,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53946,528233,Early Paleocene,,66.0,61.66,2312093,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53946,528234,Early Paleocene,,66.0,61.66,2312093,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53948,528238,Paleocene,,66.0,56.0,2165158,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,53948,528239,Paleocene,,66.0,56.0,2165158,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53948,528242,Paleocene,,66.0,56.0,2165158,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,53955,528261,Paleocene,,66.0,56.0,2316406,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53956,528265,Paleocene,,66.0,56.0,2290440,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53959,528281,Paleocene,,66.0,56.0,2325051,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,53960,528287,Paleocene,,66.0,56.0,2251582,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,53962,528290,Early Paleocene,,66.0,61.66,2619181,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,55852,538262,Paleocene,,66.0,56.0,2247307,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,55854,538266,Paleocene,,66.0,56.0,2247308,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,55855,538268,Paleocene,,66.0,56.0,2238654,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,55857,538277,Paleocene,,66.0,56.0,2126333,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,55858,538280,Paleocene,,66.0,56.0,2126336,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,55858,538281,Paleocene,,66.0,56.0,2126336,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,55859,538283,Paleocene,,66.0,56.0,2281803,NORTHERN AMERICA,True,True,10820
+Fokienia,Fokienia,Fokienia catenulata,55859,538285,Paleocene,,66.0,56.0,2281803,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,57955,558367,Paleocene,,66.0,56.0,2372534,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,57956,558368,Paleocene,,66.0,56.0,2372534,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,57967,558400,Paleocene,,66.0,56.0,2493520,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum articum,57967,558405,Paleocene,,66.0,56.0,2493520,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,57967,558406,Paleocene,,66.0,56.0,2493520,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,57973,558423,Paleocene,,66.0,56.0,2433046,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,57973,558431,Paleocene,,66.0,56.0,2433046,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,57985,558473,Paleocene,,66.0,56.0,2523708,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,57986,558477,Paleocene,,66.0,56.0,2433062,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,57987,558481,Paleocene,,66.0,56.0,2398503,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,57987,558483,Paleocene,,66.0,56.0,2398503,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,57991,558514,Paleocene,,66.0,56.0,2342316,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,57992,558519,Paleocene,,66.0,56.0,2385521,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,57993,558522,Paleocene,,66.0,56.0,2385496,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,57993,558526,Paleocene,,66.0,56.0,2385496,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,57994,558531,Paleocene,,66.0,56.0,2510775,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,57996,558546,Paleocene,,66.0,56.0,2519409,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,57997,558556,Paleocene,,66.0,56.0,2519409,NORTHERN AMERICA,True,True,10820
+Amentotaxus,Amentotaxus,Amentotaxus campbelli,58000,558564,Paleocene,,66.0,56.0,2433019,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,58007,558578,Paleocene,,66.0,56.0,2307801,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,58007,558581,Paleocene,,66.0,56.0,2307801,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,58008,558583,Paleocene,,66.0,56.0,2307801,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,58009,558584,Paleocene,,66.0,56.0,2303481,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,58021,558672,Paleocene,,66.0,56.0,2268944,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,58028,558696,Paleocene,,66.0,56.0,2178209,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,58032,558718,Paleocene,,66.0,56.0,2182526,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,58032,558719,Paleocene,,66.0,56.0,2182526,NORTHERN AMERICA,True,True,10820
+Glyptostrobus,Glyptostrobus,Glyptostrobus nordenskioldi,58037,558740,Paleocene,,66.0,56.0,2260291,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,58037,558744,Paleocene,,66.0,56.0,2260291,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,58039,558773,Paleocene,,66.0,56.0,2281901,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,58039,558774,Paleocene,,66.0,56.0,2281901,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,58083,558916,Paleocene,,66.0,56.0,2208441,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,58084,558919,Paleocene,,66.0,56.0,2230033,NORTHERN AMERICA,True,True,10820
+Eucommia,Eucommia,Eucommia serrata,58085,558924,Paleocene,,66.0,56.0,2225724,NORTHERN AMERICA,True,True,10820
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,58086,558925,Paleocene,,66.0,56.0,2225724,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum arcticum,58087,558933,Paleocene,,66.0,56.0,2230033,NORTHERN AMERICA,True,True,10820
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,64106,602440,Late Paleocene,,59.24,56.0,2510776,NORTHERN AMERICA,True,True,18516
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,64106,602444,Late Paleocene,,59.24,56.0,2510776,NORTHERN AMERICA,True,True,18516
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,113632,964957,Thanetian,,59.24,56.0,1743045,EUROPE,True,True,36943
+Sequoia,Sequoia,Sequoia sp.,116637,977216,Chattian,,27.3,23.04,2564513,Asia,True,False,37562
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,116637,977217,Chattian,,27.3,23.04,2564513,Asia,True,False,37562
+Sciadopitys,Sciadopitys,Sciadopitys sp.,116637,977219,Chattian,,27.3,23.04,2564513,Asia,True,False,37562
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,129028,1048433,Early Paleocene,,66.0,61.66,2255937,NORTHERN AMERICA,True,True,18516
+Platycarya,Platycarya americana,Platycarya americana,129152,1049148,Early Eocene,,56.0,48.07,2493504,NORTHERN AMERICA,True,True,18516
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,129222,1049325,Late Paleocene,,59.24,56.0,2337973,NORTHERN AMERICA,True,True,18516
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,129223,1049339,Late Paleocene,,59.24,56.0,2337974,NORTHERN AMERICA,True,True,18516
+Cercidiphyllum,Cercidiphyllum genetrix,Cercidiphyllum genetrix,129224,1049346,Late Paleocene,,59.24,56.0,2502136,NORTHERN AMERICA,True,True,18516
+Papuacedrus,Papuacedrus,Papuacedrus prechilensis,133019,1071692,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43000
+Acmopyle,Acmopyle engelhardti,Acmopyle engelhardti,133019,1071693,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43004
+Papuacedrus,Papuacedrus,Papuacedrus prechilensis,133043,1072317,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43000
+Gymnostoma,Gymnostoma,Gymnostoma spp.,133043,1072345,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43003
+Akania,Akania patagonica,Akania patagonica,133043,1072362,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,42725
+Akania,Akania patagonica,Akania patagonica,133045,1072470,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,42725
+Ceratopetalum,Ceratopetalum edgardoromeroi,Ceratopetalum edgardoromeroi,133045,1072490,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,66203
+Papuacedrus,Papuacedrus,Papuacedrus prechilensis,133047,1072860,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43000
+Acmopyle,Acmopyle engelhardti,Acmopyle engelhardti,133047,1072861,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43004
+Gymnostoma,Gymnostoma,Gymnostoma spp.,133047,1072885,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43003
+Gymnostoma,Gymnostoma,Gymnostoma sp.,133047,1072886,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43003
+Akania,Akania patagonica,Akania patagonica,133047,1072905,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,42725
+Ceratopetalum,Ceratopetalum edgardoromeroi,Ceratopetalum edgardoromeroi,133047,1072923,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,66203
+Papuacedrus,Papuacedrus,Papuacedrus prechilensis,133054,1073399,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43000
+Acmopyle,Acmopyle engelhardti,Acmopyle engelhardti,133054,1073400,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43004
+Gymnostoma,Gymnostoma,Gymnostoma spp.,133054,1073424,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43003
+Akania,Akania patagonica,Akania patagonica,133054,1073439,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,42725
+Gymnostoma,Gymnostoma,Gymnostoma spp.,133054,1073456,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43003
+Ripogonum,Ripogonum americanum,Ripogonum americanum,133054,1073459,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,55635
+Papuacedrus,Papuacedrus,Papuacedrus prechilensis,133056,1073656,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43000
+Acmopyle,Acmopyle engelhardti,Acmopyle engelhardti,133056,1073657,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43004
+Akania,Akania patagonica,Akania patagonica,133057,1073699,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,42725
+Acmopyle,Acmopyle engelhardti,Acmopyle engelhardti,133058,1073707,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43004
+Acmopyle,Acmopyle engelhardti,Acmopyle engelhardti,133063,1073837,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43004
+Gymnostoma,Gymnostoma,Gymnostoma spp.,133063,1073856,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43003
+Gymnostoma,Gymnostoma,Gymnostoma sp.,133063,1073857,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43003
+Acmopyle,Acmopyle engelhardti,Acmopyle engelhardti,133064,1073881,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43004
+Akania,Akania patagonica,Akania patagonica,133065,1073907,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,42725
+Acmopyle,Acmopyle engelhardti,Acmopyle engelhardti,133066,1073912,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43004
+Gymnostoma,Gymnostoma,Gymnostoma spp.,133066,1073922,Ypresian,,56.0,48.07,6870120,SOUTHERN AMERICA,True,True,43003
+Akania,Akania,Akania sp.,133752,1075296,Danian,,66.0,61.66,7042929,SOUTHERN AMERICA,True,True,43141
+Akania,Akania,Akania sp.,133753,1075323,Danian,,66.0,61.66,7042929,SOUTHERN AMERICA,True,True,43141
+Metasequoia,Metasequoia,Metasequoia sp.,139662,1104919,Uintan,,45.9,39.7,519492,NORTHERN AMERICA,True,True,44914
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,139662,1104920,Uintan,,45.9,39.7,519492,NORTHERN AMERICA,True,True,44914
+Pseudolarix,Pseudolarix,Pseudolarix sp.,139662,1104922,Uintan,,45.9,39.7,519492,NORTHERN AMERICA,True,True,44914
+Keteleeria,Keteleeria,Keteleeria sp.,139662,1104925,Uintan,,45.9,39.7,519492,NORTHERN AMERICA,True,True,44914
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,139662,1104930,Uintan,,45.9,39.7,519492,NORTHERN AMERICA,True,True,44914
+Tapiscia,Tapiscia pusilla,Tapiscia pusilla,140304,1118114,Middle Eocene,,48.07,37.71,2097461,EUROPE,True,True,45274
+Gymnostoma,Gymnostoma,Gymnostoma indet.,167109,1258702,Middle Eocene,,48.07,37.71,6661010,AUSTRALASIA,True,False,54383
+Sphenostemon,Sphenostemon,Sphenostemon spp.,167130,1258896,Late Eocene,,37.71,33.9,6661010,AUSTRALASIA,True,False,54383
+Falcatifolium,Falcatifolium eocenica,Dacrycarpus eocenica n. sp.,166825,1258965,Late Eocene,,37.71,33.9,6661010,AUSTRALASIA,True,True,54556
+Acmopyle,Acmopyle florinii,Acmopyle florinii n. sp.,166738,1259762,Late Paleocene,,59.24,56.0,6540109,AUSTRALASIA,True,True,54599
+Acmopyle,Acmopyle glabra,Acmopyle glabra n. sp.,166977,1259763,Early Eocene,,56.0,48.07,6855423,AUSTRALASIA,True,True,54599
+Acmopyle,Acmopyle setiger,Acmopyle setiger,167353,1259766,Early Eocene,,56.0,48.07,6881367,AUSTRALASIA,True,True,54599
+Gymnostoma,Gymnostoma antiquum,Gymnostoma antiquum n. sp.,166738,1259773,Late Paleocene,,59.24,56.0,6540109,AUSTRALASIA,True,False,54605
+Papuacedrus,Papuacedrus australis,Papuacedrus australis,167372,1259824,Oligocene,,33.9,23.04,6799295,AUSTRALASIA,True,True,54590
+Papuacedrus,Papuacedrus australis,Papuacedrus australis n. sp.,166832,1259825,Early Oligocene,,33.9,27.3,6820873,AUSTRALASIA,True,True,54590
+Geissois,Geissois,Quintinia psilatispora,166832,1260960,Early Oligocene,,33.9,27.3,6820873,AUSTRALASIA,True,False,54670
+Acmopyle,Acmopyle glabra,Acmopyle glabra,166832,1261031,Early Oligocene,,33.9,27.3,6820873,AUSTRALASIA,True,True,54670
+Callicoma,Callicoma serratifolia,Callicoma serratifolia,166832,1261066,Early Oligocene,,33.9,27.3,6820873,AUSTRALASIA,True,False,54691
+Vesselowskya,Vesselowskya,Vesselowskya aff. ruinfolia,166832,1261067,Early Oligocene,,33.9,27.3,6820873,AUSTRALASIA,True,False,54691
+Schizomeria,Schizomeria tasmaniensis,Schizomeria tasmaniensis n. sp.,166832,1261280,Early Oligocene,,33.9,27.3,6820873,AUSTRALASIA,True,False,54691
+Falcatifolium,Falcatifolium eocenica,Falcatifolium eocenica,166825,1261290,Late Eocene,,37.71,33.9,6661010,AUSTRALASIA,True,True,54696
+Callicoma,Callicoma serratifolia,Callicoma serratifolia,166705,1261300,Early Oligocene,,33.9,27.3,6799262,AUSTRALASIA,True,False,54698
+Callicoma,Callicoma serratifolia,Callicoma serratifolia,166735,1261301,Early Oligocene,,33.9,27.3,6825193,AUSTRALASIA,True,False,54698
+Gymnostoma,Gymnostoma tasmanianum,Gymnostoma tasmanianum n. sp.,167317,1261306,Late Oligocene,,27.3,23.04,6799262,AUSTRALASIA,True,False,54702
+Gymnostoma,Gymnostoma tasmanianum,Gymnostoma tasmanianum,166705,1261307,Early Oligocene,,33.9,27.3,6799262,AUSTRALASIA,True,False,54702
+Acmopyle,Acmopyle glabra,Acmopyle glabra,167659,1262371,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,True,54740
+Gymnostoma,Gymnostoma,Gymnostoma sp.,166977,1262406,Early Eocene,,56.0,48.07,6855423,AUSTRALASIA,True,False,54740
+Acmopyle,Acmopyle glabra,Acmopyle glabra,167646,1262414,Early Eocene,,56.0,48.07,6851104,AUSTRALASIA,True,True,54740
+Acmopyle,Acmopyle glabra,Acmopyle glabra,167648,1262427,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,True,54740
+Acmopyle,Acmopyle glabra,Acmopyle glabra,167653,1262463,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,True,54740
+Gymnostoma,Gymnostoma,Gymnostoma sp.,167653,1262467,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,False,54740
+Acmopyle,Acmopyle glabra,Acmopyle glabra,167655,1262468,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,True,54740
+Gymnostoma,Gymnostoma,Gymnostoma sp.,167658,1262502,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,False,54740
+Acmopyle,Acmopyle glabra,Acmopyle glabra,167670,1262507,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,True,54740
+Gymnostoma,Gymnostoma,Gymnostoma sp.,167670,1262515,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,False,54740
+Acmopyle,Acmopyle glabra,Acmopyle glabra,167664,1262578,Early Eocene,,56.0,48.07,6851103,AUSTRALASIA,True,True,54740
+Gymnostoma,Gymnostoma,Gymnostoma sp.,166741,1262706,Early Eocene,,56.0,48.07,6855424,AUSTRALASIA,True,False,54762
+Lomatia,Lomatia novaezelandiae,Lomatia novaezelandiae n. sp.,168546,1267689,Paleocene,,66.0,56.0,7019885,AUSTRALASIA,True,False,55137
+Metasequoia,Metasequoia disticha,Metasequoia disticha,179213,1330919,Middle Eocene,,48.07,37.71,2440162,Asia,True,False,59282
+Sequoia,Sequoia,Sequoia abietina,68021,1347394,Rupelian,,33.9,27.3,2101787,EUROPE,True,True,60711
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,70902,1427933,Lutetian,,48.07,41.03,2410103,Asia,True,False,67635
+Sequoia,Sequoia langsdorfii,Sequoia langsdorfii,70902,1427935,Lutetian,,48.07,41.03,2410103,Asia,True,False,67635
+Sequoia,Sequoia bowerbankii,Petrophiloides cellularis n. sp.,22811,1503683,Ypresian,,56.0,48.07,2002329,EUROPE,True,True,72299
+Sequoia,Sequoia bowerbankii,Petrophiloides cylindricus n. sp.,22811,1503684,Ypresian,,56.0,48.07,2002329,EUROPE,True,True,72299
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,209812,1504729,Thanetian,,59.24,56.0,1444948,EUROPE,True,True,72385
+Sequoia,Sequoia bowerbankii,Sequoia bowerbankii,22811,1505553,Ypresian,,56.0,48.07,2002329,EUROPE,True,True,72441
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,223851,1584089,Paleocene,,66.0,56.0,2202085,Asia,True,False,78641
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,223851,1584096,Paleocene,,66.0,56.0,2202085,Asia,True,False,78641
+Metasequoia,Metasequoia,Metasequoia cuneata,223851,1584098,Paleocene,,66.0,56.0,2202085,Asia,True,False,78641
+Metasequoia,Metasequoia disticha,Metasequoia disticha,223851,1584102,Paleocene,,66.0,56.0,2202085,Asia,True,False,78641
+Sequoia,Sequoia affinis,Sequoia cf. affinis,223851,1584105,Paleocene,,66.0,56.0,2202085,Asia,True,False,78641
+Sequoia,Sequoia,Sequoia chinensis,223817,1584106,Paleocene,,66.0,56.0,2111876,Asia,True,False,78641
+Sequoia,Sequoia,Sequoia abietina,223851,1584110,Paleocene,,66.0,56.0,2202085,Asia,True,False,78641
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum diversifolium,223851,1584453,Paleocene,,66.0,56.0,2202085,Asia,True,False,78641
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum diversifolium,223817,1584454,Paleocene,,66.0,56.0,2111876,Asia,True,False,78641
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum cf. genesevianum,223817,1584456,Paleocene,,66.0,56.0,2111876,Asia,True,False,78641
+Cyclocarya,Cyclocarya,Cyclocarya macroptera,223817,1584897,Paleocene,,66.0,56.0,2111876,Asia,True,False,78641
+Tetracentron,Tetracentron,Tetracentron wuyungense,223817,1585579,Paleocene,,66.0,56.0,2111876,Asia,True,False,78641
+Camptotheca,Camptotheca kyushuensis,Camptotheca kyushuensis,224520,1588682,Early Oligocene,,33.9,27.3,2915405,Asia,True,False,80658
+Glyptostrobus,Glyptostrobus europaeus,Glyptostrobus europaeus,227791,1610890,Early Eocene,,56.0,48.07,2000878,NORTHERN AMERICA,True,True,82970
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,227994,1612481,Ypresian,,56.0,48.07,2100233,NORTHERN AMERICA,True,True,83103
+Pseudolarix,Pseudolarix,Pseudolarix sp.,227994,1612488,Ypresian,,56.0,48.07,2100233,NORTHERN AMERICA,True,True,83103
+Amentotaxus,Amentotaxus,Amentotaxus ? sp.,227994,1612494,Ypresian,,56.0,48.07,2100233,NORTHERN AMERICA,True,True,83103
+Cathaya,Cathaya,Cathaya sp.,227994,1612497,Ypresian,,56.0,48.07,2100233,NORTHERN AMERICA,True,True,83103
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,227994,1612509,Ypresian,,56.0,48.07,2100233,NORTHERN AMERICA,True,True,83103
+Dipteronia,Dipteronia,Dipteronia browni,227994,1612531,Ypresian,,56.0,48.07,2100233,NORTHERN AMERICA,True,True,83103
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,228147,1613130,Bartonian,,41.03,37.71,2203892,NORTHERN AMERICA,True,True,83141
+Pseudolarix,Pseudolarix,Pseudolarix americana n. sp.,11537,1613135,Lutetian,Bartonian,48.07,37.71,2143455,NORTHERN AMERICA,True,True,83141
+Cercidiphyllum,Cercidiphyllum obtritum,Populus obtrita n. sp.,121046,1613153,Ypresian,,56.0,48.07,2100232,NORTHERN AMERICA,True,True,58379
+Platycarya,Platycarya,Platycarya <sp. A>,219102,1615417,Paleocene,,66.0,56.0,2960395,NORTHERN AMERICA,True,True,81720
+Trochodendron,Trochodendron nastae,Trochodendron nastae n. sp.,119947,1616563,Ypresian,,56.0,48.07,2143455,NORTHERN AMERICA,True,True,83596
+Trochodendron,Trochodendron,Trochodendron sp.,119947,1616564,Ypresian,,56.0,48.07,2143455,NORTHERN AMERICA,True,True,83596
+Trochodendron,Trochodendron nastae,Trochodendron nastae,147822,1616565,Ypresian,,56.0,48.07,2143455,NORTHERN AMERICA,True,True,83596
+Trochodendron,Trochodendron,Trochodendron sp.,147822,1616566,Ypresian,,56.0,48.07,2143455,NORTHERN AMERICA,True,True,83596
+Platycarya,Platycarya,Platycarya <sp. A>,228978,1618344,Ypresian,,56.0,48.07,2960395,NORTHERN AMERICA,True,True,81720
+Platycarya,Platycarya platycaryoides,Platycarya platycaryoides,228978,1618346,Ypresian,,56.0,48.07,2960395,NORTHERN AMERICA,True,True,81720
+Platycarya,Platycarya platycaryoides,Platycarya platycaryoides,228977,1618353,Ypresian,,56.0,48.07,2960395,NORTHERN AMERICA,True,True,81720
+Platycarya,Platycarya,Platycarya <sp. A>,231234,1632215,Paleocene,,66.0,56.0,2973255,NORTHERN AMERICA,True,True,85520
+Platycarya,Platycarya,Platycarya <sp. A>,231240,1632270,Paleocene,,66.0,56.0,2973255,NORTHERN AMERICA,True,True,85520
+Platycarya,Platycarya,Platycarya <sp. A>,231562,1633619,Paleocene,,66.0,56.0,2986215,NORTHERN AMERICA,True,True,85520
+Eucommia,Eucommia,Eucommia <tricolpate type>,231698,1634172,Middle Eocene,,48.07,37.71,2714194,NORTHERN AMERICA,True,True,85719
+Eucommia,Eucommia,Eucommia <tricolporate type>,231708,1634275,Late Oligocene,,27.3,23.04,2714194,NORTHERN AMERICA,True,True,85719
+Platycarya,Platycarya platycaryoides,Platycarya platycaryoides,232646,1641067,Middle Eocene,,48.07,37.71,2994853,NORTHERN AMERICA,True,True,86806
+Platycarya,Platycarya platycaryoides,Platycarya platycaryoides,232953,1642961,Middle Eocene,,48.07,37.71,2994853,NORTHERN AMERICA,True,True,86806
+Platycarya,Platycarya platycaryoides,Platycarya platycaryoides,233002,1643452,Middle Eocene,,48.07,37.71,2990534,NORTHERN AMERICA,True,True,86806
+Platycarya,Platycarya platycaryoides,Platycarya platycaryoides,233003,1643472,Ypresian,,56.0,48.07,3068200,NORTHERN AMERICA,True,True,86806
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,234638,1653957,Late Paleocene,,59.24,56.0,1997984,EUROPE,True,True,88263
+Platycarya,Platycarya,Platycarya <platycaryoides type>,236389,1665386,Middle Eocene,,48.07,37.71,3029425,NORTHERN AMERICA,True,True,73499
+Platycarya,Platycarya,Platycarya <platycaryoides type>,236391,1665437,Middle Eocene,,48.07,37.71,3029425,NORTHERN AMERICA,True,True,73499
+Platycarya,Platycarya,Platycarya <platycaryoides type>,236402,1665627,Middle Eocene,,48.07,37.71,3029425,NORTHERN AMERICA,True,True,73499
+Platycarya,Platycarya,Platycarya <platycaryoides type>,236503,1665702,Middle Eocene,,48.07,37.71,3020821,NORTHERN AMERICA,True,True,73499
+Platycarya,Platycarya,Platycarya <platycaryoides type>,236504,1665746,Middle Eocene,,48.07,37.71,3042406,NORTHERN AMERICA,True,True,73499
+Platycarya,Platycarya,Platycarya <platycaryoides type>,236534,1666036,Middle Eocene,,48.07,37.71,3029470,NORTHERN AMERICA,True,True,73499
+Platycarya,Platycarya,Platycarya <platycaryoides type>,236535,1666059,Middle Eocene,,48.07,37.71,3029470,NORTHERN AMERICA,True,True,73499
+Platycarya,Platycarya,Platycarya <platycaryoides type>,233001,1666169,Middle Eocene,,48.07,37.71,2990534,NORTHERN AMERICA,True,True,73499
+Eucommia,Eucommia,Eucommia sp.,237756,1676595,Bartonian,,41.03,37.71,2333515,NORTHERN AMERICA,True,True,90122
+Dipteronia,Dipteronia,Dipteronia sp.,237756,1676601,Bartonian,,41.03,37.71,2333515,NORTHERN AMERICA,True,True,90122
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,21220,1676624,Middle Eocene,,48.07,37.71,2333514,NORTHERN AMERICA,True,True,90123
+Tapiscia,Tapiscia,Tapiscia sp.,21220,1676650,Middle Eocene,,48.07,37.71,2333514,NORTHERN AMERICA,True,True,90123
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,238463,1683176,Paleocene,,66.0,56.0,1045816,NORTHERN AMERICA,True,True,90437
+Eucommia,Eucommia,Eucommia sp.,238558,1683738,Paleocene,,66.0,56.0,1045816,NORTHERN AMERICA,True,True,90499
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,238560,1683769,Paleocene,,66.0,56.0,1045816,NORTHERN AMERICA,True,True,90499
+Cercidiphyllum,Cercidiphyllum,Cercidiphyllum sp.,238598,1684288,Paleocene,,66.0,56.0,1054449,NORTHERN AMERICA,True,True,90437
+Metasequoia,Metasequoia occidentalis,Metasequoia occidentalis,227820,1708540,Ypresian,,56.0,48.07,1953342,NORTHERN AMERICA,True,True,92958
+Metasequoia,Metasequoia,Metasequoia sp.,276615,2047861,Oligocene,,33.9,23.04,2285973,NORTHERN AMERICA,True,True,2582
+Glyptostrobus,Glyptostrobus,Glyptostrobus sp.,28522,2078230,Tiffanian,,60.9,57.5,1953434,NORTHERN AMERICA,True,True,7800
+Metasequoia,Metasequoia,Metasequoia sp.,28522,2078231,Tiffanian,,60.9,57.5,1953434,NORTHERN AMERICA,True,True,7800

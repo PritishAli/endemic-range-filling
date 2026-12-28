@@ -1,0 +1,17 @@
+test,genera,pairs,fossil_pairs,odds_ratio,lo,hi
+"last 23 My, main",147,7986,397,2.02,1.27,3.2
+"last 23 My, clustered by region",147,7986,397,2.02,1.4,2.9
+66 My,190,10620,748,1.69,1.16,2.45
+only older than 23 My,120,6470,330,0.86,0.53,1.41
+last 5.3 My,66,3332,107,1.26,0.61,2.63
+without Europe,95,4214,169,2.3,1.15,4.6
+Europe only,61,713,141,1.24,0.52,2.96
+>=500 km from living range,112,4625,189,1.55,0.86,2.79
+>=1000 km,104,3770,149,1.43,0.72,2.84
+2+ collections,99,4993,232,1.51,0.9,2.54
+family agrees,128,6983,354,1.99,1.26,3.12
+woody genera,105,5596,316,2.21,1.33,3.68
+other genera,42,1945,74,1.24,0.27,5.67
+suitable area >=1000 km2,139,3414,217,2.52,1.53,4.17
+unsuitable,59,1708,77,1.41,0.36,5.54
+regions with >=20 collections,107,2851,209,2.13,1.09,4.15
