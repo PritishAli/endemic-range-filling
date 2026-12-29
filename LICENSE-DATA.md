@@ -11,3 +11,5 @@ passed on. `fossils_beyond_living_range.csv` comes from the Paleobiology
 Database (https://paleobiodb.org); please cite it when you use that file.
 `two_genera_cells.csv` gives map cells derived from GBIF records
 (https://doi.org/10.15468/dl.kbnnz3).
+`frost_species_ranges.csv` holds frost tolerance values from GlobTherm
+(https://doi.org/10.5061/dryad.1cv08, CC0).

@@ -1,18 +1,18 @@
 # Climate, distance and lost ranges in endemic plants: code and data
 
-Code, result tables and figure data for the paper **"Most endemic plants do not fill the climates that suit them, and fossils reveal lost ranges"** by Pritish Ali, Ashif Ali and Mahasin Ali Khan. The paper is a manuscript prepared for *New Phytologist*; its DOI will be added here when it is published.
+Code, result tables and figure data for the paper **"Climate alone rarely explains narrow plant ranges: evidence from distance, measured tolerance and fossils"** by Pritish Ali, Ashif Ali and Mahasin Ali Khan. The paper is a manuscript prepared for the *Journal of Biogeography*; its DOI will be added here when it is published.
 
-The study maps the climates of 59,759 narrow-range plant species, measures suitable land beyond their present ranges, compares natural spread with spread by people, and uses fossils to ask where restricted genera once lived.
+The study maps the climates of 59,759 narrow-range plant species, measures suitable land beyond their present ranges, compares natural spread with spread by people, tests measured heat and frost tolerance, and uses fossils to ask where restricted genera once lived.
 
 ## What is here
 
 | Folder | Contents |
 |---|---|
-| `code/fig1_…` to `fig6_…` | One script for each figure of the paper; `common.py` holds the shared style and map projection |
-| `code/analysis_record/` | The full log of the analysis code, and the script that read the GBIF snapshot |
+| `code/fig1_…` to `fig7_…` | One script for each figure of the paper; `common.py` holds the shared style and map projection |
+| `code/analysis_record/` | The full log of the analysis code, the log of the tolerance tests, and the script that read the GBIF snapshot |
 | `data/results/` | Result tables behind the numbers in the paper |
 | `data/figure_inputs/` | Map counts, fossil sites and other data that the figure scripts read |
-| `figures/` | The six figures as PNG files |
+| `figures/` | The seven figures as PNG files |
 
 ## Redraw the figures
 
@@ -24,10 +24,16 @@ cd code
 python fig1_world_maps.py
 ```
 
-Figures 1, 2, 3, 5 and 6 need nothing more. Figure 4 also needs the WorldClim 2.1 bioclimatic variables at 5 minutes ([download](https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_5m_bio.zip)), because WorldClim does not allow its files to be passed on. Unzip them and give the folder:
+Figures 1, 2, 3, 6 and 7 need nothing more. Figure 5 also needs the WorldClim 2.1 bioclimatic variables at 5 minutes ([download](https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_5m_bio.zip)), because WorldClim does not allow its files to be passed on. Unzip them and give the folder:
 
 ```
-python fig4_two_genera.py path/to/wc2.1_5m_bio
+python fig5_two_genera.py path/to/wc2.1_5m_bio
+```
+
+Figure 4 needs the Excel file of the plant thermal tolerance dataset ([download](https://doi.org/10.6084/m9.figshare.31456846)), which states no license and is therefore not copied here:
+
+```
+python fig4_tolerance.py path/to/the_file.xlsx
 ```
 
 ## The full analysis
@@ -47,6 +53,8 @@ python fig4_two_genera.py path/to/wc2.1_5m_bio
 | 71 | Final tables for Figure 2 |
 | 90 | Real and random ranges by continent |
 
+This log uses an earlier numbering: its figures 4, 5 and 6 are figures 5, 6 and 7 of the paper. `code/analysis_record/tolerance_record.py` lists the later steps T1 to T6 in the same way: heat tolerance (T1 to T3, T6), frost tolerance (T4 to T6) and introduced records against native climate limits (T5, T6).
+
 The complete run reads about 659 million plant records straight from the GBIF snapshot and needs about 2 GB of other source files.
 
 ## Source data
@@ -63,6 +71,8 @@ Please cite the sources as well as this archive. Their own terms apply.
 | Paleobiology Database | downloaded 28 December 2026, https://paleobiodb.org |
 | Dated seed plant tree (Smith & Brown 2018) | https://doi.org/10.1002/ajb2.1019 |
 | AusTraits | 8.0, https://zenodo.org/records/24543275 |
+| Plant thermal tolerance dataset (heat) | version 6, https://doi.org/10.6084/m9.figshare.31456846.v6 |
+| GlobTherm (frost) | https://doi.org/10.1038/sdata.2018.22, data https://doi.org/10.5061/dryad.1cv08 |
 | EuDiS | https://doi.org/10.3897/BDJ.11.e104079 |
 
 ## Main tables
@@ -90,11 +100,15 @@ These values use the main climate definition. They describe climate only and do 
 | `real_vs_random_ranges.csv`, `real_vs_random_by_continent.csv` | Fig. 2c |
 | `climate_definition_checks.csv` | Checks on the climate definition |
 | `occupancy_by_distance_blocks.csv`, `barrier_models_blocks.csv` | Fig. 3 |
-| `davidia_fossil_sites_climate.csv` | Fig. 4 (sites other than Gurha are approximate) |
-| `restricted_genera_past_ranges.csv` | Fig. 5 |
-| `share_once_occupied.csv`, `genera_lost_from_suitable_regions.csv` | Fig. 6a,b |
-| `reestablishment_tests.csv` | Fig. 6c |
+| `tolerance_tests.csv` | Heat and frost tolerance of narrow-range against wider-ranged species, all checks |
+| `introduced_vs_native_climate.csv` | Fig. 4c: share of records inside native climate limits, one row per species |
+| `davidia_fossil_sites_climate.csv` | Fig. 5 (sites other than Gurha are approximate) |
+| `restricted_genera_past_ranges.csv` | Fig. 6 |
+| `share_once_occupied.csv`, `genera_lost_from_suitable_regions.csv` | Fig. 7a,b |
+| `reestablishment_tests.csv` | Fig. 7c |
 | `age_and_seed_effects.csv` | Age and seed results |
+
+`data/figure_inputs/heat_species_ranges.csv` and `frost_species_ranges.csv` give the native range size and climate limits of the species with measured tolerance. The first covers all matched species; the tests use the 826 that were measured beside another species.
 
 In all tables, `bound` means almost no suitable climate elsewhere, `near` connected land within 1,000 km, `far` distant connected land, and `sea` land across sea. `lo` and `hi` are the ends of 95% intervals. In `share_once_occupied.csv` these come from resampling genera; for all regions together, the paper reports the wider interval from resampling regions, in the last two columns.
 

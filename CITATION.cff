@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite this repository and the paper."
 type: dataset
 title: "Climate, distance and lost ranges in endemic plants: code and data"
-version: 1.0.0
+version: 1.1.0
 authors:
   - family-names: "Ali"
     given-names: "Pritish"

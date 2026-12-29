@@ -1,0 +1,18 @@
+test,term,species,narrow_range,estimate_C,lo,hi,p
+main,narrow,826,68,-0.287,-0.716,0.142,0.19
+no native-heat term,narrow,826,68,-0.213,-0.635,0.209,0.322
+clustered by family,narrow,826,68,-0.287,-0.759,0.185,0.234
+in situ only,narrow,791,60,-0.261,-0.728,0.207,0.275
+natural vegetation,narrow,454,37,-0.096,-0.69,0.498,0.751
+broadleaved,narrow,773,63,-0.391,-0.815,0.033,0.07
+radius <=250 vs >=1000 km,narrow,613,25,-0.899,-1.612,-0.185,0.014
+"same family, same site",narrow,526,44,-0.419,-0.911,0.072,0.095
+slope on native maximum,tx,826,68,-0.033,-0.08,0.014,0.172
+"native maximum, narrow minus wide",narrow,826,68,-1.908,-2.64,-1.177,0.0
+"frost, garden main",narrow,103,46,-1.352,-2.578,-0.125,0.031
+"frost, slope on native minimum",tn,103,46,0.605,0.321,0.89,0.0
+"frost, two gardens",narrow,124,60,-1.02,-2.154,0.113,0.078
+"frost, no native-cold term",narrow,103,46,-0.022,-1.272,1.229,0.973
+"frost, by origin",narrow,103,46,-1.37,-2.623,-0.118,0.032
+"frost, radius <=250 vs >=1000 km",narrow,35,17,-3.307,-5.455,-1.159,0.003
+"native minimum, narrow minus wide",narrow,103,46,2.196,0.895,3.498,0.001
